@@ -543,7 +543,7 @@ input[type="text"], input[type="password"], .btn.ghost, .node { -webkit-backdrop
 // nombre    : nombre sugerido en su perfil
 // grupo     : lo que ve en su perfil
 // hash      : la contraseña cifrada (no se guarda la contraseña en texto)
-// cargo     : solo para dirección; entra con su nombre (en "matricula", sin espacios ni acentos) y la app muestra su cargo
+// cargo     : puesto que muestra la app (vista: cómo se llama su recuadro de inicio). Dirección: entra con su nombre (en "matricula", sin espacios ni acentos) y la app muestra su cargo
 // activo    : pon false para cerrar esa cuenta
 // vence     : fecha límite opcional, "AAAA-MM-DD"; el último día todavía entra
 //
@@ -552,13 +552,14 @@ input[type="text"], input[type="password"], .btn.ghost, .node { -webkit-backdrop
 window.MEC_ACCOUNTS = [
   {matricula: "LUISZUNHER", nombre: "Luis Zunher", cargo: "Director General", libre: true, hash: "297051f78ba34e60d227edc0ae52a78a484527ec2fd42cb5cdbf212ef01d44d5", activo: true, vence: null},
   {matricula: "ULISESSALDIVAR", nombre: "Ulises Saldívar", cargo: "Director Administrativo", libre: true, hash: "e5758281ca03c8f4b645e83c1e11865b24bfe2ce3647e3cdf53a64ddbaa5b796", activo: true, vence: null},
-  {matricula: "MEC-001", nombre: "Jessica", grupo: "Básico 1 · Grupo piloto", libre: true, hash: "507b4a767ff79cf26aa1d30a3e13381e652550314975f48b8b9793934dd600cb", activo: true, vence: null},
-  {matricula: "MEC-002", nombre: "Jazmín", grupo: "Básico 1 · Grupo piloto", libre: true, hash: "44f94916436ef397a2b249cfaa30e15be12655c9e5becada02eb9b7261b91ad2", activo: true, vence: null},
-  {matricula: "MEC-003", nombre: "Eunice", grupo: "Básico 1 · Grupo piloto", libre: true, hash: "4eba6f66e0cd6f616d314e02fa9dd6697aced31fe7ae846896d37eb29b891af9", activo: true, vence: null},
-  {matricula: "MEC-004", nombre: "Fernanda", grupo: "Básico 1 · Grupo piloto", libre: true, hash: "0ecf3ce832a44e903b3c90356943592320db35a9c1bf4285d568e85810d3d81a", activo: true, vence: null},
+  {matricula: "MEC-001", nombre: "Jessica", cargo: "Supervisora General", vista: "supervisión", admin: true, hash: "46c2024188a00542b3042d8a3eb7ae71817f46c01bd8c4f1e40768216997a272", activo: true, vence: null},
+  {matricula: "MEC-002", nombre: "Jazmín", cargo: "Supervisora General", vista: "supervisión", admin: true, hash: "1cfc5c93e377ff5341279b07743bf5cd8fda3c66fffa96a4976702cd0c0583dc", activo: true, vence: null},
+  {matricula: "MEC-003", nombre: "Eunice", grupo: "Básico 1 · Grupo piloto", libre: true, hash: "b243248d44d1466942ea23616ae2f4e6746834e3a5e4ef32a62399cb6c1a6c3a", activo: true, vence: null},
+  {matricula: "MEC-004", nombre: "Fernanda", grupo: "Básico 1 · Grupo piloto", libre: true, hash: "0337e8f68d8c25b3df93318980bbc2f2ed268efc9c37220b7b4f8be1996af573", activo: true, vence: null},
   {matricula: "MECADMIN", nombre: "Aniken", grupo: "Básico 1 · Grupo piloto", admin: true, hash: "a9dded117f953150af54e185f45bbdcd3591e0b06ebf5b731c054823bcaffb33", activo: true, vence: null},
-  {matricula: "MEC-005", nombre: "Litzy", grupo: "Básico 1 · Grupo piloto", hash: "34e2d9f9fe7575896d8d65ba0f0c8d81f9be63e3bdaa3fa0968f38de11f19231", activo: true, vence: null},
-  {matricula: "MEC-006", nombre: "Evelyn", grupo: "Básico 1 · Grupo piloto", hash: "156b1dac85576c9e3fb9174705e8f33f85e99b8b2f0d50571aef43ca6f45890f", activo: true, vence: null},
+  {matricula: "MEC-005", nombre: "Litzy", grupo: "Básico 1 · Grupo piloto", hash: "6f90328e5bf26b3309f644be378800a7f55bc62c43569602ef30b80460146e57", activo: true, vence: null},
+  {matricula: "MEC-007", nombre: "David", cargo: "Coordinador Académico", vista: "coordinación académica", admin: true, hash: "24ecf0ffee4cb15e63ebb34566fde9cdf4c495392c9b5e5ef5159f18d12b54aa", activo: true, vence: null},
+  {matricula: "MEC-006", nombre: "Evelyn", grupo: "Básico 1 · Grupo piloto", hash: "7e37b7b0a6804dbad6006295a05e2f2c7592eb343a08f83f36454020c00a857c", activo: true, vence: null},
   {matricula: "A2039361", nombre: "Victoria Carolina", grupo: "Básico 1 · ED03", hash: "9a32fb41cdbf9032849a673105049f64f92a583d5adb4d8754547080599a01c3", activo: true, vence: null},
   {matricula: "A2039402", nombre: "Perla Xochitl", grupo: "Básico 1 · ED03", hash: "eaa2c868b45d87c9d41781e3a9d2cb90d43fb00e94455178d32b925a02bc8c0e", activo: true, vence: null},
   {matricula: "A2039408", nombre: "Jesús Antonio", grupo: "Básico 1 · ED03", hash: "f2832bbafb080993b6b00a2a877724ad8e8e7045bcc258bf24f5472c7174fa83", activo: true, vence: null},
@@ -2143,7 +2144,7 @@ window.MEC_MANUAL = {
     app.innerHTML = brandbar() +
       '<p class="eyebrow">' + (account.cargo ? esc(account.cargo) : esc(C.nivel) + " · Semana " + C.semana) + (DEMO ? " · Vista previa" : "") + "</p>" +
       '<h1 style="margin:8px 0 18px">' + greeting() + ",<br>" + esc(p.name) + "</h1>" +
-      (account.cargo ? '<div class="card" style="margin-bottom:18px"><h3>Vista de dirección</h3><p class="muted" style="margin-top:6px">Tiene abiertas todas las clases, las prácticas y el manual, tal como los ven los alumnos.</p></div>' : "") + hero +
+      (account.cargo ? '<div class="card" style="margin-bottom:18px"><h3>Vista de ' + esc(account.vista || "dirección") + '</h3><p class="muted" style="margin-top:6px">Todas las clases, las prácticas y el manual están abiertos, tal como los ven los alumnos.</p></div>' : "") + hero +
       '<div class="card"><div class="row-between"><h3>Tu semana</h3><span class="muted" style="font-size:14px">' + done + " de " + C.clases.length + " tareas</span></div>" +
       '<div class="bar" role="progressbar" aria-valuemin="0" aria-valuemax="' + C.clases.length + '" aria-valuenow="' + done + '"><i style="width:' + Math.round((done / C.clases.length) * 100) + '%"></i></div>' +
       '<div class="week">' + week + "</div></div>" + socialBlock() + nav();
