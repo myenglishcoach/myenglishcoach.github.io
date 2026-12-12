@@ -384,6 +384,15 @@ input[type="text"], input[type="password"], .btn.ghost {
   background: rgba(5, 5, 20, 0.55); -webkit-backdrop-filter: blur(18px) saturate(160%); backdrop-filter: blur(18px) saturate(160%);
   animation: promoFade 0.3s var(--ease) both; }
 .promo.out { animation: promoOut 0.25s ease both; }
+.privacy { position: fixed; inset: 0; z-index: 60; background: var(--bg); overflow-y: auto; -webkit-overflow-scrolling: touch; animation: promoIn 0.35s var(--ease) both; }
+.privacy.out { animation: promoOut 0.25s ease both; }
+.privacy-in { max-width: 640px; margin: 0 auto; padding: 18px 22px 60px; }
+.privacy-top { position: sticky; top: 0; display: flex; justify-content: flex-end; padding: 6px 0; z-index: 1; }
+.privacy h1 { font-size: 26px; margin: 4px 0 4px; }
+.privacy h2 { font-size: 17px; margin: 24px 0 8px; color: var(--gold-text); }
+.privacy p, .privacy li { line-height: 1.6; margin: 0 0 8px; }
+.privacy ul { padding-left: 20px; margin: 0 0 8px; }
+.linkish { background: none; border: 0; padding: 0; font: inherit; color: var(--gold-text); font-weight: 600; text-decoration: underline; cursor: pointer; }
 .promo-card { position: relative; width: min(400px, 100%); display: flex; flex-direction: column; gap: 12px; animation: promoIn 0.45s var(--ease) both; }
 .promo-card img { display: block; width: 100%; max-height: calc(100dvh - 160px); object-fit: contain; border-radius: 24px;
   box-shadow: 0 0 0 1px rgba(255,255,255,0.12), 0 24px 60px rgba(0,0,0,0.55); background: #000; }
@@ -636,6 +645,13 @@ window.MEC_PROMO = {
 
 // WhatsApp de cada coordinadora de aula. "¿Olvidaste tu contraseña?" abre el de la coordinadora
 // del grupo de la matrícula escrita; si no hay matrícula o grupo, abre el WhatsApp general de arriba.
+// Aviso de privacidad de la app. Para cambiar el domicilio, el teléfono o la fecha, edita estos datos.
+window.MEC_PRIVACY = {
+  responsable: "My English Coach, S.C.",
+  domicilio: "1ra. Cerrada de las Salinas número 11, colonia San Pedro, Texcoco de Mora, Texcoco, Estado de México, C.P. 56105",
+  whatsapp: "55 1342 3198",
+  actualizado: "14 de diciembre de 2026"
+};
 window.MEC_CEAS = {
   "Evelyn": "https://wa.me/5215635611367",
   "Litzy": "https://wa.me/qr/YCMZI425CZYNO1"
@@ -659,7 +675,7 @@ window.MEC_DEMO = false;
 window.MEC_CONTENT = {
  "nivel": "Básico 1",
  "semana": 1,
- "fuente": "Presentaciones de adultos en MAT BASICO 1EF (Drive). Las traducciones al español de la clase 2 son mías, para que las revises.",
+ "fuente": "Presentaciones de adultos en MAT BASICO 1EF (Drive); las clases 5 y 8 vienen de MAT BASICO 1MEC porque no hay versión EF. Las traducciones al español son mías, para que las revises.",
  "clases": [
   {
    "n": 1,
@@ -1495,6 +1511,264 @@ window.MEC_CONTENT = {
      "correcta": 1
     }
    ]
+  },
+  {
+   "n": 5,
+   "pagina": 7,
+   "dia": "Lunes",
+   "titulo": "Verb to be",
+   "titulo_es": "El verbo to be: ser o estar",
+   "reglas": [
+    "I → am: I am Luis.",
+    "He, she, it → is: He is Ricky. She is Shakira. It is Garfield.",
+    "You, we, they → are: You are a student. We are Mexicans. They are Luis Miguel and Thalía.",
+    "Si hablas de una persona o cosa, usa is. Si son dos o más, usa are: My dog is smart. My sisters are teachers."
+   ],
+   "vocabulario": [
+    {
+     "grupo": "Pronombres y verbo to be",
+     "pares": [
+      ["I am", "yo soy / estoy"],
+      ["You are", "tú eres / estás"],
+      ["He is", "él es / está"],
+      ["She is", "ella es / está"],
+      ["It is", "eso es / está"],
+      ["We are", "nosotros somos / estamos"],
+      ["They are", "ellos son / están"]
+     ]
+    },
+    {
+     "grupo": "Verbos de la semana (1 a 8)",
+     "pares": [
+      ["answer", "contestar"],
+      ["arrive", "llegar"],
+      ["ask", "pedir / preguntar"],
+      ["be", "ser / estar"],
+      ["break", "romper"],
+      ["bring", "traer"],
+      ["buy", "comprar"],
+      ["choose", "escoger"]
+     ]
+    }
+   ],
+   "ejemplos": [
+    ["She is Sara.", "Ella es Sara."],
+    ["Tom is my brother.", "Tom es mi hermano."],
+    ["Sally and Peter are from Mexico.", "Sally y Peter son de México."],
+    ["My brother is a doctor.", "Mi hermano es doctor."],
+    ["My father and my mom are at home.", "Mi papá y mi mamá están en casa."],
+    ["We are in our English class.", "Estamos en nuestra clase de inglés."]
+   ],
+   "tarea": "Escribe 8 oraciones con el verbo to be: una con cada pronombre (I, you, he, she, it, we, they) y una sobre My English Coach. Ejemplo: 'She is my sister.' Revisa que uses am, is o are según la persona.",
+   "practica": [
+    {"q": "I ___ a student.", "opciones": ["is", "am", "are", "be"], "correcta": 1},
+    {"q": "She ___ Shakira.", "opciones": ["are", "am", "is", "be"], "correcta": 2},
+    {"q": "They ___ Luis Miguel and Thalía.", "opciones": ["are", "is", "am", "be"], "correcta": 0},
+    {"q": "My dog ___ smart.", "opciones": ["are", "am", "be", "is"], "correcta": 3},
+    {"q": "We ___ in our English class.", "opciones": ["is", "are", "am", "be"], "correcta": 1},
+    {"q": "¿Qué pronombre usas para un gato o una cosa?", "opciones": ["he", "she", "it", "they"], "correcta": 2},
+    {"q": "My sisters ___ teachers.", "opciones": ["is", "am", "are", "be"], "correcta": 2},
+    {"q": "¿Qué significa 'bring'?", "opciones": ["comprar", "traer", "romper", "llegar"], "correcta": 1}
+   ]
+  },
+  {
+   "n": 6,
+   "pagina": 7,
+   "dia": "Martes",
+   "titulo": "Verb to be: questions and negatives",
+   "titulo_es": "To be en preguntas y negativos",
+   "reglas": [
+    "Para preguntar, el verbo va primero: He is Ricky → Is he Ricky?",
+    "Respuesta corta: Yes, he is. / No, he isn't.",
+    "Para negar, agrega not: is not = isn't, are not = aren't, I am not (no se contrae como 'amn't').",
+    "Respuesta larga: No, I am not from Canada. I am from Mexico."
+   ],
+   "vocabulario": [
+    {
+     "grupo": "Preguntas y respuestas cortas",
+     "items": [
+      "Is he Ricky?",
+      "Yes, he is.",
+      "No, he isn't.",
+      "Are they Thalía and Luis?",
+      "Yes, they are.",
+      "No, they aren't.",
+      "Are you from Mexico?",
+      "Yes, I am.",
+      "No, I am not."
+     ]
+    },
+    {
+     "grupo": "Verbos de la semana (9 a 16)",
+     "pares": [
+      ["clean", "limpiar"],
+      ["come", "venir"],
+      ["cook", "cocinar"],
+      ["dance", "bailar"],
+      ["do", "hacer"],
+      ["draw", "dibujar"],
+      ["drink", "beber"],
+      ["eat", "comer"]
+     ]
+    }
+   ],
+   "ejemplos": [
+    ["Are you married?", "No, I am not married. I am single."],
+    ["Is Shakira from Spain?", "No, she isn't from Spain. She is from Colombia."],
+    ["Are we in our French class?", "No, we aren't. We are in our English class."],
+    ["Is English your first language?", "No, it isn't. It is my second language."],
+    ["Is your best friend a chef?", "Yes, he is."]
+   ],
+   "tarea": "Contesta estas preguntas con respuesta corta y respuesta larga: Are you from Brazil? Is your teacher a man? Are you married? Is English your first language? Ejemplo: 'No, I am not. I am from Mexico.'",
+   "practica": [
+    {"q": "¿Cuál es la pregunta de 'He is Ricky'?", "opciones": ["He is Ricky?", "Is he Ricky?", "Are he Ricky?", "Ricky is he?"], "correcta": 1},
+    {"q": "Are you from Mexico? (sí)", "opciones": ["Yes, I am.", "Yes, I is.", "Yes, you are.", "Yes, I are."], "correcta": 0},
+    {"q": "Is she a doctor? (no)", "opciones": ["No, she aren't.", "No, she not.", "No, she isn't.", "No, she am not."], "correcta": 2},
+    {"q": "'aren't' es la forma corta de…", "opciones": ["are not", "am not", "is not", "are no"], "correcta": 0},
+    {"q": "___ they Thalía and Luis?", "opciones": ["Is", "Am", "Be", "Are"], "correcta": 3},
+    {"q": "Am I a teacher? (sí, le contestas a tu maestro)", "opciones": ["Yes, I am.", "Yes, you are.", "Yes, he is.", "Yes, we are."], "correcta": 1},
+    {"q": "¿Cuál oración negativa es correcta?", "opciones": ["I amn't from Canada.", "I not from Canada.", "I am not from Canada.", "I isn't from Canada."], "correcta": 2},
+    {"q": "¿Qué significa 'draw'?", "opciones": ["beber", "dibujar", "bailar", "cocinar"], "correcta": 1}
+   ]
+  },
+  {
+   "n": 7,
+   "pagina": 8,
+   "dia": "Miércoles",
+   "titulo": "Adjectives",
+   "titulo_es": "Adjetivos para describir personas",
+   "reglas": [
+    "Para pedir que te describan a alguien: What's he like? / What's she like? (¿Cómo es?)",
+    "El adjetivo va después del verbo to be: She is smart. He is tall.",
+    "Very y really = muy. A little = un poco: He is very funny. She is a little short.",
+    "Contracciones: I'm, you're, we're, they're, he's, she's, it's."
+   ],
+   "vocabulario": [
+    {
+     "grupo": "Adjetivos",
+     "pares": [
+      ["pretty", "bonita"],
+      ["handsome", "guapo"],
+      ["good-looking", "atractivo"],
+      ["tall", "alto"],
+      ["short", "bajo"],
+      ["thin", "delgado"],
+      ["a little heavy", "un poco pasado de peso"],
+      ["nice", "amable / agradable"],
+      ["friendly", "amigable"],
+      ["funny", "divertido / chistoso"],
+      ["serious", "serio"],
+      ["shy", "tímido"],
+      ["smart", "inteligente"]
+     ]
+    },
+    {
+     "grupo": "Contracciones",
+     "pares": [
+      ["I am", "I'm"],
+      ["You are", "You're"],
+      ["We are", "We're"],
+      ["They are", "They're"],
+      ["He is", "He's"],
+      ["She is", "She's"],
+      ["It is", "It's"]
+     ]
+    },
+    {
+     "grupo": "Verbos de la semana (17 a 24)",
+     "pares": [
+      ["feel", "sentir"],
+      ["fly", "volar"],
+      ["forget", "olvidar"],
+      ["find", "encontrar"],
+      ["get up", "levantarse"],
+      ["give", "dar"],
+      ["go", "ir"],
+      ["help", "ayudar"]
+     ]
+    }
+   ],
+   "ejemplos": [
+    ["What's Shakira like?", "She's very nice. She's really pretty."],
+    ["What's Ricky like?", "He's tall. He's really friendly."],
+    ["What's your best friend like?", "¿Cómo es tu mejor amigo?"],
+    ["What are you like?", "¿Cómo eres tú?"]
+   ],
+   "tarea": "Describe a tres personas con 3 adjetivos cada una: tu mejor amigo, alguien de tu familia y tú. Usa very, really o a little al menos una vez. Ejemplo: 'My sister is really funny, smart and a little shy.'",
+   "practica": [
+    {"q": "¿Qué significa 'What's she like?'", "opciones": ["¿Qué le gusta?", "¿Cómo es ella?", "¿Dónde está ella?", "¿Quién es ella?"], "correcta": 1},
+    {"q": "¿Qué significa 'shy'?", "opciones": ["tímido", "serio", "chistoso", "alto"], "correcta": 0},
+    {"q": "'She is' en forma corta es…", "opciones": ["Shes", "She'is", "She's", "S'he"], "correcta": 2},
+    {"q": "¿Cómo se dice 'inteligente'?", "opciones": ["nice", "smart", "funny", "friendly"], "correcta": 1},
+    {"q": "He is ___ tall. (muy)", "opciones": ["a little", "very", "much", "many"], "correcta": 1},
+    {"q": "¿Cuál oración está bien?", "opciones": ["She smart is.", "Is smart she.", "She is smart.", "She are smart."], "correcta": 2},
+    {"q": "'They are' en forma corta es…", "opciones": ["They're", "Their", "There", "They's"], "correcta": 0},
+    {"q": "¿Qué significa 'forget'?", "opciones": ["encontrar", "dar", "olvidar", "volar"], "correcta": 2}
+   ]
+  },
+  {
+   "n": 8,
+   "pagina": 9,
+   "dia": "Jueves",
+   "titulo": "Song: Hello, Goodbye · Opposites",
+   "titulo_es": "Canción y adjetivos opuestos",
+   "nota": "La presentación de esta clase es la versión MEC (en MAT BASICO 1EF no hay clase 8). La letra de la canción viene en el manual, página 9; en la app solo van los adjetivos y los verbos.",
+   "reglas": [
+    "En clase escuchan la canción 'Hello, Goodbye' de The Beatles. La letra está en tu manual, página 9.",
+    "La canción juega con palabras opuestas: yes / no, stop / go, hello / goodbye, high / low.",
+    "Repasa los opuestos de abajo: aprender las palabras en pares ayuda a recordarlas."
+   ],
+   "vocabulario": [
+    {
+     "grupo": "Opuestos de la canción",
+     "pares": [
+      ["yes", "no"],
+      ["stop", "go"],
+      ["hello", "goodbye"],
+      ["high", "low"]
+     ]
+    },
+    {
+     "grupo": "Adjetivos opuestos",
+     "pares": [
+      ["tall", "short"],
+      ["pretty", "ugly"],
+      ["slim", "a little heavy"],
+      ["strong", "weak"],
+      ["happy", "sad"],
+      ["shy", "extroverted"],
+      ["nice", "rude"],
+      ["interesting", "boring"],
+      ["young", "old"],
+      ["funny", "serious"],
+      ["lazy", "hard working"]
+     ]
+    },
+    {
+     "grupo": "Verbos de la semana (25 a 32)",
+     "pares": [
+      ["leave", "salir / dejar"],
+      ["like", "gustar"],
+      ["look", "mirar"],
+      ["make", "hacer"],
+      ["need", "necesitar"],
+      ["read", "leer"],
+      ["ride", "pasear / montar"],
+      ["run", "correr"]
+     ]
+    }
+   ],
+   "tarea": "Escucha la canción con el código QR de tu manual (página 9) y escribe 5 pares de opuestos que escuches o que aprendiste en la semana. Luego escribe una oración con cada uno. Ejemplo: 'My brother is tall, but I am short.'",
+   "practica": [
+    {"q": "¿Cuál es el opuesto de 'tall'?", "opciones": ["short", "slim", "old", "weak"], "correcta": 0},
+    {"q": "¿Cuál es el opuesto de 'happy'?", "opciones": ["shy", "boring", "sad", "rude"], "correcta": 2},
+    {"q": "¿Cuál es el opuesto de 'young'?", "opciones": ["new", "old", "short", "lazy"], "correcta": 1},
+    {"q": "¿Cuál es el opuesto de 'interesting'?", "opciones": ["funny", "serious", "boring", "ugly"], "correcta": 2},
+    {"q": "En la canción, ¿cuál es el opuesto de 'stop'?", "opciones": ["no", "go", "low", "goodbye"], "correcta": 1},
+    {"q": "¿Qué significa 'lazy'?", "opciones": ["flojo", "trabajador", "débil", "grosero"], "correcta": 0},
+    {"q": "¿Cuál es el opuesto de 'strong'?", "opciones": ["slim", "weak", "short", "sad"], "correcta": 1},
+    {"q": "¿Qué significa 'need'?", "opciones": ["leer", "correr", "necesitar", "gustar"], "correcta": 2}
+   ]
   }
  ]
 };
@@ -1952,6 +2226,11 @@ window.MEC_MANUAL = {
     var weeks = Math.floor(diff / 7), dow = diff % 7;
     return dow > 3 ? weeks * 4 + 4 : weeks * 4 + dow + 1;
   }
+  function weekOf(n) { return Math.floor((n - 1) / 4) + 1; }
+  function lastWeek() { return weekOf(C.clases.length); }
+  // Semana que se muestra: la del día de hoy, sin pasar de la última que ya tiene contenido
+  function curWeek() { var tn = todayNum(); return tn < 1 ? 1 : Math.min(weekOf(tn), lastWeek()); }
+  function weekClasses(w) { return C.clases.filter(function (c) { return weekOf(c.n) === w; }); }
   function isUnlocked(n) { return DEMO || (account && (account.admin || account.libre)) ? true : new Date() >= openAt(n); }
   function classByNum(n) { return C.clases.filter(function (c) { return c.n === n; })[0]; }
   function say(text) {
@@ -2021,6 +2300,44 @@ window.MEC_MANUAL = {
     document.body.appendChild(el);
     el.querySelector(".promo-x").focus();
   }
+  function showPrivacy() {
+    if (document.querySelector(".privacy")) return;
+    var A = window.MEC_PRIVACY || {}, wa = esc(A.whatsapp || "");
+    var el = document.createElement("div");
+    el.className = "privacy"; el.setAttribute("role", "dialog"); el.setAttribute("aria-modal", "true"); el.setAttribute("aria-label", "Aviso de privacidad");
+    el.innerHTML = '<div class="privacy-in"><div class="privacy-top"><button class="icon-btn" type="button" id="privx" aria-label="Cerrar">' + icon("close") + "</button></div>" +
+      '<p class="eyebrow">My English Coach App</p><h1>Aviso de privacidad</h1><p class="muted">Última actualización: ' + esc(A.actualizado || "") + "</p>" +
+      "<h2>¿Quién es responsable de tus datos?</h2><p>" + esc(A.responsable || "My English Coach") + " (en adelante, My English Coach), con domicilio en " + esc(A.domicilio || "") +
+      ", es responsable del uso y la protección de tus datos personales, conforme a la Ley Federal de Protección de Datos Personales en Posesión de los Particulares.</p>" +
+      "<h2>¿Qué datos usamos?</h2><p>Dentro de la app usamos:</p><ul>" +
+      "<li>Tu matrícula, tu nombre, tu grupo y su horario, para identificarte.</li>" +
+      "<li>Cómo quieres que te llamemos, tu color, tu ícono y tus metas.</li>" +
+      "<li>Tu avance: tareas marcadas, resultados de las prácticas y la página del manual que viste.</li>" +
+      "<li>Tus preferencias de la app, como el modo día o noche y el tamaño de letra.</li></ul>" +
+      "<p>Para tu inscripción, My English Coach ya cuenta con tus datos de contacto e identificación (nombre completo, fecha de nacimiento, teléfono celular, correo electrónico y CURP) y, si eres menor de edad, con el teléfono de tu madre, padre o tutor. No usamos datos personales sensibles ni datos financieros en la app.</p>" +
+      "<h2>¿Dónde se guardan?</h2><p>Tu avance y tus preferencias se guardan solo en tu teléfono, en el almacenamiento del navegador. Por ahora no se envían a ningún servidor de My English Coach ni se comparten. Si borras los datos del navegador o cambias de teléfono, se pierden. Si más adelante los guardamos en línea para que no se pierdan, actualizaremos este aviso y te lo diremos en la app.</p>" +
+      "<h2>¿Para qué los usamos?</h2><p>Finalidades necesarias para el servicio:</p><ul>" +
+      "<li>Identificarte cuando inicias sesión.</li><li>Mostrarte las clases, las prácticas y el manual de tu grupo según su horario.</li>" +
+      "<li>Llevar tu avance para que tú lo veas.</li><li>Darte seguimiento académico y atención, por ejemplo restablecer tu contraseña con tu coordinadora de aula.</li></ul>" +
+      "<p>Finalidades adicionales, no necesarias para el servicio:</p><ul><li>Enviarte avisos e información de promociones, como el programa de recomendados.</li><li>Invitarte a encuestas de calidad.</li></ul>" +
+      "<p>Si no quieres que usemos tus datos para estas finalidades adicionales, escríbenos por WhatsApp al " + wa + ". Negarte no afecta tus clases ni tu servicio.</p>" +
+      "<h2>¿Compartimos tus datos?</h2><p>No vendemos ni compartimos tus datos con terceros sin tu consentimiento, salvo en los casos que permite la ley. Ten en cuenta que:</p><ul>" +
+      "<li>Cuando usas los botones de WhatsApp o de redes sociales, la conversación sucede en esas plataformas y se rige por sus propios avisos de privacidad.</li>" +
+      "<li>La app está publicada en GitHub Pages. Al abrirla, ese servicio puede registrar datos técnicos, como la dirección IP, para funcionar y protegerse.</li></ul>" +
+      "<h2>Cookies y rastreo</h2><p>La app no usa cookies de publicidad ni herramientas de rastreo. Solo usa el almacenamiento del navegador para recordar tu sesión, tu avance y tus preferencias.</p>" +
+      "<h2>Si eres menor de edad</h2><p>Si tienes menos de 18 años, tu madre, padre o tutor debe conocer este aviso y estar de acuerdo con que uses la app.</p>" +
+      "<h2>Tus derechos (ARCO)</h2><p>Puedes pedir conocer qué datos tenemos de ti (acceso), corregirlos (rectificación), que los eliminemos (cancelación) u oponerte a algún uso (oposición). También puedes revocar tu consentimiento o limitar el uso de tus datos.</p>" +
+      "<p>Para hacerlo, escríbenos por WhatsApp al " + wa + " o acude a nuestro domicilio. Tu solicitud debe incluir tu nombre completo, tu matrícula, qué derecho quieres ejercer y una identificación oficial; si la presenta alguien en tu nombre, también una carta poder y su identificación. Te responderemos por WhatsApp o por correo electrónico en un máximo de 20 días hábiles, y si procede, lo haremos efectivo en los 15 días hábiles siguientes. Para borrar al instante tu avance de este teléfono, usa la opción «Borrar mi avance de este teléfono» en tu perfil.</p>" +
+      "<p>Si consideras que no se respetaron tus derechos, puedes acudir a la autoridad de protección de datos personales.</p>" +
+      "<h2>Cambios a este aviso</h2><p>Si este aviso cambia, publicaremos la versión nueva aquí mismo, con su fecha de actualización.</p></div>";
+    function close() { el.classList.add("out"); document.removeEventListener("keydown", onKey); setTimeout(function () { el.remove(); }, 240); }
+    function onKey(e) { if (e.key === "Escape") close(); }
+    el.querySelector("#privx").addEventListener("click", close);
+    document.addEventListener("keydown", onKey);
+    document.body.appendChild(el);
+    el.querySelector("#privx").focus();
+  }
+  document.addEventListener("click", function (e) { if (e.target.closest && e.target.closest("[data-privacy]")) { e.preventDefault(); showPrivacy(); } });
   function longAway() {
     var hrs = PROMO.horas || 6;
     return !store.lastActive || Date.now() - store.lastActive > hrs * 3600000;
@@ -2111,7 +2428,8 @@ window.MEC_MANUAL = {
       '<button type="button" class="pw-eye" id="eye" aria-label="Mostrar contraseña">' + icon("eye") + "</button></div>" +
       '<div id="err" class="err" role="alert">' + esc(ui.error) + '</div><div style="height:18px"></div>' +
       '<button class="btn" id="go" type="submit">Entrar</button></form>' +
-      '<p class="hint" style="text-align:center;margin-top:18px">¿Olvidaste tu contraseña?<br><a id="forgot" target="_blank" rel="noopener" style="color:var(--gold-text);font-weight:600"></a></p>';
+      '<p class="hint" style="text-align:center;margin-top:18px">¿Olvidaste tu contraseña?<br><a id="forgot" target="_blank" rel="noopener" style="color:var(--gold-text);font-weight:600"></a></p>' +
+      '<p class="hint" style="text-align:center;margin-top:10px"><button type="button" class="linkish" data-privacy>Aviso de privacidad</button></p>';
     bindBrandbar();
     var pw = document.getElementById("pw"), mat = document.getElementById("mat");
     function updateForgot() {
@@ -2154,7 +2472,7 @@ window.MEC_MANUAL = {
       '<label class="f">¿Para qué quieres inglés? <span class="muted" style="text-transform:none;letter-spacing:0;font-weight:500">(hasta 3)</span></label><div class="chips" id="goals">' +
       GOALS.map(function (g) { return '<button class="goal' + (d.goals.indexOf(g) > -1 ? " on" : "") + '" data-g="' + esc(g) + '">' + esc(g) + "</button>"; }).join("") + "</div>" +
       '<label class="consent"><input type="checkbox" id="consent"' + (d.consent ? " checked" : "") + ">" +
-      "<span>Acepto que My English Coach guarde mi nombre y mi avance en esta app para darme seguimiento en mi curso.</span></label>" +
+      "<span>Leí el <button type=\"button\" class=\"linkish\" data-privacy>aviso de privacidad</button> y acepto que My English Coach use mis datos y mi avance en esta app para darme seguimiento en mi curso.</span></label>" +
       '<button class="btn" id="go">Empezar</button><div style="height:10px"></div>' +
       '<button class="btn ghost" id="out">' + "No soy " + esc(account.nombre || account.matricula) + ", cerrar sesión</button>";
     bindBrandbar();
@@ -2196,7 +2514,8 @@ window.MEC_MANUAL = {
 
   function renderHome() {
     var p = state.profile, tn = todayNum();
-    var done = C.clases.filter(function (c) { return state.tasks[c.n]; }).length;
+    var wk = curWeek(), wcl = weekClasses(wk);
+    var done = wcl.filter(function (c) { return state.tasks[c.n]; }).length;
     var current = tn >= 1 && tn <= C.clases.length ? classByNum(tn) : null;
     var plus = '<svg class="plus" viewBox="0 0 24 24"><path d="M12 2v20M2 12h20"/></svg><svg class="plus b" viewBox="0 0 24 24"><path d="M12 2v20M2 12h20"/></svg>';
     var hero;
@@ -2205,24 +2524,24 @@ window.MEC_MANUAL = {
         '<p class="sub">Clase ' + current.n + " · " + esc(current.titulo) + "</p>" + statusChips(current) +
         (isUnlocked(current.n) ? '<button class="btn gold" data-open="' + current.n + '">Abrir la clase de hoy</button>' : '<button class="btn gold" disabled>' + esc(opensLabel(current.n)) + "</button>") + "</div>";
     } else if (tn > C.clases.length) {
-      hero = '<div class="hero">' + plus + '<span class="pill">Semana 1 completa</span><h2>Ya tienes toda la semana</h2>' +
+      hero = '<div class="hero">' + plus + '<span class="pill">Semana ' + wk + ' completa</span><h2>Ya tienes toda la semana</h2>' +
         '<p class="sub">Las clases nuevas aparecen aquí conforme avanza tu grupo. Mientras, repasa las que ya viste.</p>' +
         '<button class="btn gold" data-nav-to="classes">Ver mis clases</button></div>';
     } else {
       hero = '<div class="hero">' + plus + '<span class="pill">Pronto</span><h2>Tu curso empieza el lunes 7 de diciembre</h2><p class="sub">Aquí verás tu clase del día.</p></div>';
     }
-    var week = C.clases.map(function (c) {
+    var week = wcl.map(function (c) {
       var un = isUnlocked(c.n), cls = state.tasks[c.n] ? "done" : c.n === tn ? "today" : un ? "" : "locked";
       return '<button class="day" data-open="' + c.n + '"' + (un ? "" : " disabled") + '><span>' + DAYS_SHORT[c.dia] + '</span><span class="node ' + cls + '">' +
         (state.tasks[c.n] ? icon("check") : c.n) + "</span></button>";
     }).join("");
 
     app.innerHTML = brandbar() +
-      '<p class="eyebrow">' + (account.cargo ? esc(account.cargo) : esc(C.nivel) + " · Semana " + C.semana) + (DEMO ? " · Vista previa" : "") + "</p>" +
+      '<p class="eyebrow">' + (account.cargo ? esc(account.cargo) : esc(C.nivel) + " · Semana " + wk) + (DEMO ? " · Vista previa" : "") + "</p>" +
       '<h1 style="margin:8px 0 18px">' + greeting() + ",<br>" + esc(p.name) + "</h1>" +
       (account.cargo ? '<div class="card" style="margin-bottom:18px"><h3>Vista de ' + esc(account.vista || "dirección") + '</h3><p class="muted" style="margin-top:6px">Todas las clases, las prácticas y el manual están abiertos, tal como los ven los alumnos.</p></div>' : "") + hero + tipCard() +
-      '<div class="card"><div class="row-between"><h3>Tu semana</h3><span class="muted" style="font-size:14px">' + done + " de " + C.clases.length + " tareas</span></div>" +
-      '<div class="bar" role="progressbar" aria-valuemin="0" aria-valuemax="' + C.clases.length + '" aria-valuenow="' + done + '"><i style="width:' + Math.round((done / C.clases.length) * 100) + '%"></i></div>' +
+      '<div class="card"><div class="row-between"><h3>Tu semana</h3><span class="muted" style="font-size:14px">' + done + " de " + wcl.length + " tareas</span></div>" +
+      '<div class="bar" role="progressbar" aria-valuemin="0" aria-valuemax="' + wcl.length + '" aria-valuenow="' + done + '"><i style="width:' + Math.round((done / wcl.length) * 100) + '%"></i></div>' +
       '<div class="week">' + week + "</div></div>" + socialBlock() + nav();
 
     bindBrandbar(); bindNav(); bindOpen();
@@ -2253,11 +2572,11 @@ window.MEC_MANUAL = {
 
   function renderClasses() {
     var tn = todayNum();
-    app.innerHTML = brandbar() + '<h1 style="margin-bottom:6px">Mis clases</h1><p class="muted" style="margin-bottom:20px">' + esc(C.nivel) + " · Semana " + C.semana + "</p>" +
+    app.innerHTML = brandbar() + '<h1 style="margin-bottom:6px">Mis clases</h1><p class="muted" style="margin-bottom:20px">' + esc(C.nivel) + " · Semana " + curWeek() + "</p>" +
       C.clases.map(function (c) {
-        var un = isUnlocked(c.n), today = c.n === tn;
+        var un = isUnlocked(c.n), today = c.n === tn, head = (c.n - 1) % 4 === 0 && lastWeek() > 1 ? '<p class="group-title">Semana ' + weekOf(c.n) + "</p>" : "";
         var sub = un ? esc(c.dia) + " · " + (state.tasks[c.n] ? "Tarea lista" : "Tarea pendiente") + (state.scores[c.n] != null ? " · Práctica " + state.scores[c.n] + "%" : "") : esc(opensLabel(c.n));
-        return '<button class="class-row' + (today ? " today" : "") + (un ? "" : " locked") + '" data-open="' + c.n + '"' + (un ? "" : " disabled") + '>' +
+        return head + '<button class="class-row' + (today ? " today" : "") + (un ? "" : " locked") + '" data-open="' + c.n + '"' + (un ? "" : " disabled") + '>' +
           '<span class="class-num">' + (un ? c.n : icon("lock")) + '</span><span class="class-meta"><div class="t">' + esc(c.titulo_es) + '</div><div class="s">' + sub + "</div></span>" +
           (un ? '<span class="chev">' + icon("chev") + "</span>" : "") + "</button>";
       }).join("") + nav();
@@ -2440,7 +2759,7 @@ window.MEC_MANUAL = {
       '<div style="height:22px"></div><button class="btn ghost" id="save">Guardar cambios</button><div style="height:10px"></div>' +
       '<p class="hint" style="text-align:center">¿Olvidaste tu contraseña? Tu coordinadora de aula te la puede restablecer.</p>' +
       '<div style="height:10px"></div>' +
-      '<button class="btn text" id="reset">Borrar mi avance de este teléfono</button>' + '<div style="height:14px"></div>' + socialBlock() + nav();
+      '<button class="btn text" id="reset">Borrar mi avance de este teléfono</button>' + '<p class="hint" style="text-align:center"><button type="button" class="linkish" data-privacy>Aviso de privacidad</button></p>' + '<div style="height:14px"></div>' + socialBlock() + nav();
     var color = p.color;
     bindBrandbar(); bindNav();
     document.getElementById("out").addEventListener("click", logout);
