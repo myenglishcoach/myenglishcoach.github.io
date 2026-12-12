@@ -548,6 +548,99 @@ input[type="text"], input[type="password"], .btn.ghost, .node { -webkit-backdrop
 .reader-nav .btn { min-height: 56px; }
 .man-link { margin-top: 14px; }
 @media (prefers-reduced-motion: reduce) { .qr-hot { animation: none; } }
+/* ===== Temas de color (v6) ===== */
+/* Cada tema define su paleta de día y de noche. Sin data-theme se ve el tema Clásico. */
+:root[data-theme="espacial"] { --bg: #f3f1ff; --head: #1f1652; --navy: #2a1f7a; --red: #ff3f8e; --gold: #8b6cff; --gold-2: #c3b5ff; --gold-text: #5b3fd6; --nav-on: #6a4cff; --line: #e3defa; --tile-bd: #ddd6fb; --cta-bg: #2a1f7a;
+  --t-btn: linear-gradient(180deg, #b9a6ff, #8b6cff); --t-btn-fg: #fff; --t-sh: rgba(139, 108, 255, 0.35);
+  --t-hero: radial-gradient(circle at 18% 22%, #fff 0 1px, transparent 1.6px), radial-gradient(circle at 74% 64%, #fff 0 1.2px, transparent 1.8px), radial-gradient(circle at 52% 18%, rgba(255,255,255,.7) 0 1px, transparent 1.5px), radial-gradient(circle at 88% 38%, rgba(255,255,255,.8) 0 1px, transparent 1.6px), radial-gradient(110% 90% at 92% -10%, rgba(255, 79, 154, 0.5), transparent 55%), radial-gradient(100% 80% at -5% 115%, rgba(80, 200, 255, 0.42), transparent 60%), linear-gradient(160deg, #2e2386, #130c42 68%, #07051c);
+  --t-amb: radial-gradient(55% 40% at 8% 4%, rgba(122, 92, 255, 0.34), transparent 72%), radial-gradient(48% 36% at 98% 22%, rgba(255, 90, 170, 0.22), transparent 72%), radial-gradient(60% 44% at 85% 96%, rgba(80, 200, 255, 0.30), transparent 72%), radial-gradient(52% 40% at 0% 78%, rgba(160, 120, 255, 0.22), transparent 72%), #f3f1ff; }
+:root[data-theme="espacial"][data-mode="dark"] { --bg: #04031a; --surface: #0d0b2a; --surface-2: #16133a; --line: rgba(157, 139, 255, 0.25); --text: #eeeaff; --head: #fff; --muted: #a7a2c9; --gold: #9d8bff; --gold-2: #c9bfff; --gold-text: #b9abff; --navy: #9d8bff; --red: #ff5fa8; --nav-on: #b9abff; --tile-bd: rgba(157, 139, 255, 0.4); --cta-bg: linear-gradient(180deg, #c9bfff, #9d8bff); --cta-fg: #120b3d; --t-hi: #b9abff; --t-hi-a: rgba(157, 139, 255, 0.45); --t-btn-fg: #120b3d; --t-btn: linear-gradient(180deg, #d6ccff, #9d8bff);
+  --t-amb: radial-gradient(circle at 12% 18%, #fff 0 1.3px, transparent 2px), radial-gradient(circle at 84% 12%, #cfe9ff 0 1.1px, transparent 1.8px), radial-gradient(circle at 66% 38%, #fff 0 0.9px, transparent 1.5px), radial-gradient(circle at 30% 52%, #e6ddff 0 1.1px, transparent 1.8px), radial-gradient(circle at 92% 66%, #fff 0 1.3px, transparent 2px), radial-gradient(circle at 46% 84%, #cfe9ff 0 0.9px, transparent 1.5px), radial-gradient(circle at 6% 92%, #fff 0 1.1px, transparent 1.8px), radial-gradient(circle at 58% 6%, #fff 0 0.8px, transparent 1.4px), radial-gradient(circle at 22% 34%, rgba(255,255,255,.7) 0 0.7px, transparent 1.2px), radial-gradient(circle at 76% 88%, rgba(255,255,255,.7) 0 0.8px, transparent 1.3px), radial-gradient(70% 45% at 85% 10%, rgba(255, 79, 154, 0.22), transparent 70%), radial-gradient(80% 50% at 10% 60%, rgba(110, 80, 255, 0.28), transparent 70%), radial-gradient(70% 45% at 70% 105%, rgba(60, 190, 255, 0.20), transparent 70%), #04031a; }
+
+:root[data-theme="oceano"] { --bg: #eefaf9; --head: #063a4a; --navy: #075e73; --red: #ff6b5a; --gold: #19b3b9; --gold-2: #8be3e0; --gold-text: #0b7f86; --nav-on: #0b8c94; --line: #d3eeec; --tile-bd: #cdebe9; --cta-bg: #075e73;
+  --t-btn: linear-gradient(180deg, #8ff0e8, #19b3b9); --t-btn-fg: #032a33; --t-sh: rgba(25, 179, 185, 0.35);
+  --t-hero: radial-gradient(90% 60% at 80% 0%, rgba(140, 245, 235, 0.38), transparent 60%), radial-gradient(80% 60% at 10% 110%, rgba(255, 140, 120, 0.28), transparent 60%), linear-gradient(165deg, #0b7a90, #063a4a 65%, #02202b);
+  --t-amb: radial-gradient(55% 40% at 8% 4%, rgba(25, 179, 185, 0.30), transparent 72%), radial-gradient(48% 36% at 98% 22%, rgba(80, 160, 255, 0.22), transparent 72%), radial-gradient(60% 44% at 85% 96%, rgba(255, 190, 150, 0.32), transparent 72%), radial-gradient(52% 40% at 0% 78%, rgba(60, 220, 200, 0.22), transparent 72%), #eefaf9; }
+:root[data-theme="oceano"][data-mode="dark"] { --bg: #021419; --surface: #08222a; --surface-2: #0d2f39; --line: rgba(63, 217, 208, 0.22); --text: #e6fbfa; --head: #fff; --muted: #9cc3c4; --gold: #3fd9d0; --gold-2: #9ff2ea; --gold-text: #6fe8e0; --navy: #3fd9d0; --red: #ff8a7a; --nav-on: #6fe8e0; --tile-bd: rgba(63, 217, 208, 0.4); --cta-bg: linear-gradient(180deg, #9ff2ea, #3fd9d0); --cta-fg: #032a33; --t-hi: #6fe8e0; --t-hi-a: rgba(63, 217, 208, 0.45);
+  --t-hero: radial-gradient(90% 60% at 80% 0%, rgba(63, 217, 208, 0.30), transparent 60%), linear-gradient(165deg, #0a4555, #04222b 65%, #01121a);
+  --t-amb: radial-gradient(circle at 14% 24%, rgba(111, 232, 224, 0.9) 0 1.3px, transparent 2px), radial-gradient(circle at 82% 16%, rgba(111, 232, 224, 0.7) 0 1.1px, transparent 1.8px), radial-gradient(circle at 70% 46%, rgba(160, 255, 240, 0.6) 0 1px, transparent 1.6px), radial-gradient(circle at 26% 66%, rgba(111, 232, 224, 0.7) 0 1.2px, transparent 2px), radial-gradient(circle at 90% 74%, rgba(111, 232, 224, 0.8) 0 1.4px, transparent 2px), radial-gradient(circle at 48% 88%, rgba(160, 255, 240, 0.5) 0 1px, transparent 1.6px), radial-gradient(90% 45% at 50% -8%, rgba(40, 200, 200, 0.22), transparent 65%), radial-gradient(85% 40% at 50% 108%, rgba(30, 110, 200, 0.22), transparent 70%), #021419; }
+
+:root[data-theme="atardecer"] { --bg: #fff4ee; --head: #4a1838; --navy: #7a1f4f; --red: #ff3d6e; --gold: #ff8a4c; --gold-2: #ffc59a; --gold-text: #c4521c; --nav-on: #e8456f; --line: #f8dfd3; --tile-bd: #f6d8cb; --cta-bg: #7a1f4f;
+  --t-btn: linear-gradient(180deg, #ffd08a, #ff9a4c); --t-btn-fg: #3a1206; --t-sh: rgba(255, 138, 76, 0.38);
+  --t-hero: radial-gradient(70% 50% at 85% 105%, rgba(255, 200, 90, 0.55), transparent 65%), linear-gradient(165deg, #ff7a59 0%, #e8456f 42%, #6b2a7a 100%);
+  --t-amb: radial-gradient(55% 40% at 8% 4%, rgba(255, 138, 76, 0.30), transparent 72%), radial-gradient(48% 36% at 98% 22%, rgba(232, 69, 111, 0.24), transparent 72%), radial-gradient(60% 44% at 85% 96%, rgba(255, 200, 90, 0.34), transparent 72%), radial-gradient(52% 40% at 0% 78%, rgba(170, 100, 220, 0.20), transparent 72%), #fff4ee; }
+:root[data-theme="atardecer"][data-mode="dark"] { --bg: #140812; --surface: #1f0e1c; --surface-2: #2a1427; --line: rgba(255, 154, 92, 0.22); --text: #fff0ea; --head: #fff; --muted: #c9a9b6; --gold: #ff9a5c; --gold-2: #ffc89a; --gold-text: #ffb27f; --navy: #ff9a5c; --red: #ff5c86; --nav-on: #ffb27f; --tile-bd: rgba(255, 154, 92, 0.4); --cta-bg: linear-gradient(180deg, #ffd08a, #ff9a5c); --cta-fg: #3a1206; --t-hi: #ffb27f; --t-hi-a: rgba(255, 154, 92, 0.45);
+  --t-hero: radial-gradient(90% 60% at 50% 115%, rgba(255, 140, 60, 0.45), transparent 62%), linear-gradient(170deg, #5a1a4a, #2a0c25 60%, #120510);
+  --t-amb: radial-gradient(circle at 16% 20%, rgba(255, 210, 160, 0.8) 0 1.2px, transparent 2px), radial-gradient(circle at 80% 14%, rgba(255, 210, 160, 0.6) 0 1px, transparent 1.6px), radial-gradient(circle at 62% 40%, rgba(255, 180, 200, 0.5) 0 1px, transparent 1.6px), radial-gradient(circle at 28% 62%, rgba(255, 210, 160, 0.5) 0 1px, transparent 1.6px), radial-gradient(90% 45% at 50% -8%, rgba(232, 69, 111, 0.26), transparent 65%), radial-gradient(85% 45% at 50% 108%, rgba(255, 140, 60, 0.26), transparent 70%), #140812; }
+
+:root[data-theme="bosque"] { --bg: #f1f8f2; --head: #123a2a; --navy: #1d5c42; --red: #e85d3a; --gold: #3aa76d; --gold-2: #a9e2bf; --gold-text: #237a4c; --nav-on: #2e9460; --line: #d9ecdf; --tile-bd: #d3e9da; --cta-bg: #1d5c42;
+  --t-btn: linear-gradient(180deg, #c6f0d4, #4cbf7f); --t-btn-fg: #062114; --t-sh: rgba(58, 167, 109, 0.35);
+  --t-hero: radial-gradient(80% 60% at 90% -10%, rgba(255, 230, 130, 0.40), transparent 60%), linear-gradient(160deg, #1f6a4b, #0f3527 68%, #06180f);
+  --t-amb: radial-gradient(55% 40% at 8% 4%, rgba(58, 167, 109, 0.28), transparent 72%), radial-gradient(48% 36% at 98% 22%, rgba(255, 220, 110, 0.28), transparent 72%), radial-gradient(60% 44% at 85% 96%, rgba(140, 210, 120, 0.30), transparent 72%), radial-gradient(52% 40% at 0% 78%, rgba(60, 180, 160, 0.20), transparent 72%), #f1f8f2; }
+:root[data-theme="bosque"][data-mode="dark"] { --bg: #04110b; --surface: #0a1d14; --surface-2: #10291d; --line: rgba(111, 220, 154, 0.22); --text: #eaf7ef; --head: #fff; --muted: #9dbfae; --gold: #6fdc9a; --gold-2: #b5f0c9; --gold-text: #8ee8b0; --navy: #6fdc9a; --red: #ff8a5c; --nav-on: #8ee8b0; --tile-bd: rgba(111, 220, 154, 0.4); --cta-bg: linear-gradient(180deg, #c6f0d4, #6fdc9a); --cta-fg: #062114; --t-hi: #8ee8b0; --t-hi-a: rgba(111, 220, 154, 0.45);
+  --t-hero: radial-gradient(80% 60% at 85% 110%, rgba(200, 255, 120, 0.22), transparent 62%), linear-gradient(165deg, #12402c, #082016 62%, #030c07);
+  --t-amb: radial-gradient(circle at 14% 26%, rgba(214, 255, 120, 0.9) 0 1.4px, transparent 2.4px), radial-gradient(circle at 80% 18%, rgba(214, 255, 120, 0.7) 0 1.2px, transparent 2px), radial-gradient(circle at 66% 48%, rgba(214, 255, 120, 0.6) 0 1.1px, transparent 2px), radial-gradient(circle at 30% 70%, rgba(214, 255, 120, 0.7) 0 1.3px, transparent 2.2px), radial-gradient(circle at 88% 78%, rgba(214, 255, 120, 0.8) 0 1.4px, transparent 2.4px), radial-gradient(circle at 50% 90%, rgba(214, 255, 120, 0.5) 0 1px, transparent 1.8px), radial-gradient(90% 45% at 50% -8%, rgba(60, 170, 110, 0.22), transparent 65%), radial-gradient(85% 40% at 50% 108%, rgba(120, 200, 80, 0.16), transparent 70%), #04110b; }
+
+:root[data-theme="sakura"] { --bg: #fff3f7; --head: #4f1430; --navy: #8a2352; --red: #e0457b; --gold: #f07aa6; --gold-2: #ffc2d6; --gold-text: #b8336a; --nav-on: #d63c78; --line: #f7dbe5; --tile-bd: #f5d4e0; --cta-bg: #8a2352;
+  --t-btn: linear-gradient(180deg, #ffd1e0, #f58ab2); --t-btn-fg: #3d0a22; --t-sh: rgba(240, 122, 166, 0.38);
+  --t-hero: radial-gradient(circle at 20% 30%, rgba(255, 210, 225, 0.9) 0 2px, transparent 3px), radial-gradient(circle at 78% 70%, rgba(255, 210, 225, 0.8) 0 2.4px, transparent 3.4px), radial-gradient(circle at 60% 20%, rgba(255, 210, 225, 0.7) 0 1.6px, transparent 2.6px), radial-gradient(90% 70% at 90% -10%, rgba(255, 170, 200, 0.45), transparent 60%), linear-gradient(160deg, #b8336a, #6e1a45 68%, #2e0a1e);
+  --t-amb: radial-gradient(55% 40% at 8% 4%, rgba(240, 122, 166, 0.30), transparent 72%), radial-gradient(48% 36% at 98% 22%, rgba(255, 180, 140, 0.24), transparent 72%), radial-gradient(60% 44% at 85% 96%, rgba(200, 150, 255, 0.24), transparent 72%), radial-gradient(52% 40% at 0% 78%, rgba(255, 150, 190, 0.24), transparent 72%), #fff3f7; }
+:root[data-theme="sakura"][data-mode="dark"] { --bg: #13060d; --surface: #1e0b15; --surface-2: #29111d; --line: rgba(255, 143, 186, 0.22); --text: #ffeef5; --head: #fff; --muted: #c8a3b4; --gold: #ff8fba; --gold-2: #ffc4da; --gold-text: #ffa8c8; --navy: #ff8fba; --red: #ff6b9a; --nav-on: #ffa8c8; --tile-bd: rgba(255, 143, 186, 0.4); --cta-bg: linear-gradient(180deg, #ffd1e0, #ff8fba); --cta-fg: #3d0a22; --t-hi: #ffa8c8; --t-hi-a: rgba(255, 143, 186, 0.45);
+  --t-hero: radial-gradient(circle at 20% 30%, rgba(255, 190, 215, 0.6) 0 2px, transparent 3px), radial-gradient(circle at 78% 70%, rgba(255, 190, 215, 0.5) 0 2.4px, transparent 3.4px), radial-gradient(90% 60% at 50% 115%, rgba(255, 110, 160, 0.35), transparent 62%), linear-gradient(165deg, #4d1230, #240818 62%, #10040a);
+  --t-amb: radial-gradient(circle at 14% 22%, rgba(255, 180, 210, 0.85) 0 1.6px, transparent 2.6px), radial-gradient(circle at 82% 14%, rgba(255, 180, 210, 0.6) 0 1.3px, transparent 2.2px), radial-gradient(circle at 68% 44%, rgba(255, 180, 210, 0.5) 0 1.2px, transparent 2px), radial-gradient(circle at 26% 66%, rgba(255, 180, 210, 0.6) 0 1.4px, transparent 2.4px), radial-gradient(circle at 90% 76%, rgba(255, 180, 210, 0.7) 0 1.5px, transparent 2.5px), radial-gradient(90% 45% at 50% -8%, rgba(224, 69, 123, 0.24), transparent 65%), radial-gradient(85% 40% at 50% 108%, rgba(170, 80, 200, 0.18), transparent 70%), #13060d; }
+
+/* Lo que el tema cambia en pantalla */
+:root[data-theme] .ambient { background: var(--t-amb); }
+:root[data-theme] .hero { background: var(--t-hero); box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.22), 0 18px 40px var(--t-sh, rgba(0, 0, 0, 0.3)); }
+:root[data-theme][data-mode="dark"] .hero { border-color: var(--t-hi-a); box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.14), 0 0 34px var(--t-hi-a), 0 18px 40px rgba(0, 0, 0, 0.6); }
+:root[data-theme] .btn.gold { background: var(--t-btn); color: var(--t-btn-fg); box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.55), 0 8px 22px var(--t-sh, rgba(0, 0, 0, 0.25)); }
+:root[data-theme][data-mode="dark"] .icon-btn, :root[data-theme][data-mode="dark"] .back, :root[data-theme][data-mode="dark"] .tab.on,
+:root[data-theme][data-mode="dark"] .seg button.on, :root[data-theme][data-mode="dark"] .idx-aud { color: var(--t-hi); }
+:root[data-theme][data-mode="dark"] .class-num { background: var(--surface-2); color: var(--t-hi); box-shadow: inset 0 0 0 1px var(--t-hi-a); }
+:root[data-theme][data-mode="dark"] .class-row.today .class-num { background: var(--red); color: #fff; box-shadow: none; }
+:root[data-theme][data-mode="dark"] .node.done { background: var(--surface-2); color: var(--t-hi); border-color: var(--t-hi); }
+:root[data-theme][data-mode="dark"] .goal.on { background: var(--cta-bg); color: var(--cta-fg); border-color: var(--t-hi); }
+:root[data-theme][data-mode="dark"] .dialog p.b { background: var(--surface-2); color: var(--text); }
+:root[data-theme][data-mode="dark"] .st { background: rgba(255, 255, 255, 0.10); color: #fff; }
+:root[data-theme][data-mode="dark"] .soc.tt .soc-c { box-shadow: inset 0 0 0 1px var(--t-hi-a), 0 10px 24px rgba(0, 0, 0, 0.5); }
+
+/* Selector de tema en el perfil */
+.themes { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+.theme { border: 1px solid var(--line); background: var(--surface); border-radius: 18px; padding: 8px 8px 10px; cursor: pointer; font: inherit; color: var(--text); text-align: center; }
+.theme .sw-prev { display: block; height: 54px; border-radius: 12px; margin-bottom: 8px; position: relative; overflow: hidden; }
+.theme b { font-size: 14px; font-weight: 600; }
+.theme.on { box-shadow: 0 0 0 2px var(--bg), 0 0 0 4px var(--gold); }
+:root:not([data-mode="dark"]) .theme { background: var(--glass); -webkit-backdrop-filter: blur(20px); backdrop-filter: blur(20px); }
+
+/* Writing, nivel de las preguntas, tutorial y guía de instalación */
+.lvl { display: inline-block; font-size: 12px; font-weight: 700; letter-spacing: 0.6px; text-transform: uppercase; padding: 4px 10px; border-radius: 999px; margin-left: 8px; }
+.lvl-1 { background: var(--ok-bg); color: var(--ok); }
+.lvl-2 { background: color-mix(in srgb, var(--gold) 18%, transparent); color: var(--gold-text); }
+.lvl-3 { background: var(--bad-bg); color: var(--bad); }
+.example { white-space: pre-line; background: var(--surface-2); border-radius: 14px; padding: 12px 14px; font-style: italic; margin: 10px 0 4px; line-height: 1.55; }
+textarea.wr { width: 100%; min-height: 150px; border-radius: 16px; border: 1px solid var(--line); background: var(--surface); color: var(--text); font: inherit; font-size: 17px; line-height: 1.5; padding: 14px; resize: vertical; margin-top: 8px; }
+textarea.wr:focus { outline: 2px solid var(--gold); outline-offset: 1px; }
+.wcount { font-size: 13px; color: var(--muted); text-align: right; margin: 6px 2px 12px; }
+.tour { position: fixed; inset: 0; z-index: 70; display: grid; place-items: center; padding: 20px; background: rgba(5, 5, 20, 0.55); -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px); animation: promoIn 0.35s var(--ease) both; }
+.tour.out { animation: promoOut 0.25s ease both; }
+.tour-card { width: min(400px, 100%); background: var(--bg); border-radius: 28px; padding: 26px 22px 20px; text-align: center; box-shadow: 0 30px 80px rgba(0, 0, 0, 0.35); border: 1px solid var(--line); }
+.tour-ic { width: 84px; height: 84px; border-radius: 26px; margin: 0 auto 16px; display: grid; place-items: center; background: var(--t-hero, linear-gradient(155deg, #000060, #14148f)); color: #fff; box-shadow: 0 12px 30px rgba(0, 0, 60, 0.25); }
+.tour-ic svg.i { width: 40px; height: 40px; stroke: #fff; }
+.tour-card h2 { margin-bottom: 8px; }
+.tour-card p { color: var(--muted); font-size: 16px; line-height: 1.55; min-height: 76px; }
+.dots { display: flex; justify-content: center; gap: 6px; margin: 16px 0; }
+.dots i { width: 7px; height: 7px; border-radius: 50%; background: var(--line); transition: width 0.3s var(--ease), background 0.3s; }
+.dots i.on { width: 22px; border-radius: 99px; background: var(--gold); }
+.tour-btns { display: grid; grid-template-columns: 1fr 1.4fr; gap: 10px; }
+.os-tabs { margin: 14px 0 6px; }
+.steps { list-style: none; padding: 0; margin: 10px 0 0; counter-reset: st; }
+.steps li { position: relative; padding: 4px 0 16px 48px; counter-increment: st; line-height: 1.55; }
+.steps li::before { content: counter(st); position: absolute; left: 0; top: 0; width: 34px; height: 34px; border-radius: 50%; display: grid; place-items: center; background: var(--cta-bg); color: var(--cta-fg); font-family: var(--display); font-weight: 700; }
+.steps .k { display: inline-flex; align-items: center; gap: 4px; padding: 1px 8px; border-radius: 8px; background: var(--surface-2); border: 1px solid var(--line); font-weight: 600; white-space: nowrap; }
+.steps .k svg.i { width: 17px; height: 17px; }
+.note { background: color-mix(in srgb, var(--gold) 12%, transparent); border-radius: 14px; padding: 12px 14px; margin-top: 6px; line-height: 1.5; }
+.help-btns { display: grid; gap: 10px; }
+:root[data-theme]:not([data-mode="dark"]) { --surface-2: color-mix(in srgb, var(--gold) 9%, #fff); }
 
 </style>
 <div id="app" aria-live="polite"></div>
@@ -754,67 +847,18 @@ window.MEC_CONTENT = {
    ],
    "tarea": "Escribe tu propio diálogo de 6 líneas: te saludas con alguien, preguntas su nombre y se despiden. Cambia 'Good morning' por el saludo que corresponda a la hora en que lo escribes.",
    "practica": [
-    {
-     "q": "Son las 8:00 p. m. ¿Qué saludo formal usas?",
-     "opciones": [
-      "Good morning",
-      "Good afternoon",
-      "Good evening",
-      "Good bye"
-     ],
-     "correcta": 2
-    },
-    {
-     "q": "¿Cuál es un saludo informal?",
-     "opciones": [
-      "Good evening",
-      "What's up",
-      "Good afternoon",
-      "Nice to meet you"
-     ],
-     "correcta": 1
-    },
-    {
-     "q": "Alguien te dice 'Nice to meet you'. ¿Qué respondes?",
-     "opciones": [
-      "See you later",
-      "Nice to meet you, too",
-      "I am fine",
-      "Good night"
-     ],
-     "correcta": 1
-    },
-    {
-     "q": "¿Cómo preguntas el nombre de alguien?",
-     "opciones": [
-      "How are you doing?",
-      "What's your name?",
-      "What about you?",
-      "How do you say?"
-     ],
-     "correcta": 1
-    },
-    {
-     "q": "¿Cuál es una despedida?",
-     "opciones": [
-      "Hello",
-      "Hi",
-      "See you tomorrow",
-      "Excuse me"
-     ],
-     "correcta": 2
-    },
-    {
-     "q": "No sabes decir 'mesa' en inglés. ¿Qué preguntas?",
-     "opciones": [
-      "How do you say 'mesa' in English?",
-      "What's your name?",
-      "How are you doing?",
-      "See you later"
-     ],
-     "correcta": 0
-    }
-   ]
+    {"nivel": 1, "q": "¿Qué significa 'Good morning'?", "opciones": ["Buenos días", "Buenas noches", "Buenas tardes", "Adiós"], "correcta": 0},
+    {"nivel": 1, "q": "¿Cuál es una despedida?", "opciones": ["Hello", "See you later", "Hi", "Good morning"], "correcta": 1},
+    {"nivel": 1, "q": "¿Cómo saludas a un amigo de forma informal?", "opciones": ["Good evening", "Excuse me", "Hi", "Good night"], "correcta": 2},
+    {"nivel": 1, "q": "¿Qué significa 'What's your name?'", "opciones": ["¿Cómo estás?", "¿De dónde eres?", "¿Qué hora es?", "¿Cómo te llamas?"], "correcta": 3},
+    {"nivel": 2, "q": "Son las 8:00 p. m. y llegas a tu clase. ¿Qué saludo usas?", "opciones": ["Good evening", "Good morning", "Good night", "Good afternoon"], "correcta": 0},
+    {"nivel": 2, "q": "Alguien te dice 'Nice to meet you'. ¿Qué respondes?", "opciones": ["Good night", "Nice to meet you, too", "What's up", "Excuse me"], "correcta": 1},
+    {"nivel": 2, "q": "Te preguntan 'How are you doing?'. ¿Cuál es una buena respuesta?", "opciones": ["My name is Ana", "See you tomorrow", "I am great, thank you", "Good evening"], "correcta": 2},
+    {"nivel": 2, "q": "Quieres llamar la atención de alguien con cortesía. ¿Qué dices?", "opciones": ["See you", "What's up", "Good night", "Excuse me"], "correcta": 3},
+    {"nivel": 3, "q": "Completa: 'Nice to meet you. ___ Laura.'", "opciones": ["My name is", "I am fine", "What's", "See you"], "correcta": 0},
+    {"nivel": 3, "q": "No sabes cómo se dice 'mesa' en inglés. ¿Qué preguntas?", "opciones": ["What's the meaning of 'mesa'?", "How do you say 'mesa' in English?", "How are you doing?", "What's your name?"], "correcta": 1}
+   ],
+   "writing": {"prompt": "Escribe un mini diálogo de 4 líneas: saluda a alguien, pregúntale su nombre y despídete.", "ejemplo": "A: Good evening! What's your name?\nB: My name is Ana. Nice to meet you.\nA: Nice to meet you, too.\nB: See you tomorrow!"}
   },
   {
    "n": 2,
@@ -908,67 +952,18 @@ window.MEC_CONTENT = {
    ],
    "tarea": "Deletrea en voz alta tu nombre, tu apellido y tres palabras de la lista de la casa. Grábate o díselo a alguien y pídele que las escriba para comprobar.",
    "practica": [
-    {
-     "q": "¿Qué letra sigue después de la G?",
-     "opciones": [
-      "F",
-      "H",
-      "I",
-      "J"
-     ],
-     "correcta": 1
-    },
-    {
-     "q": "¿Cómo se pregunta cómo se escribe tu apellido?",
-     "opciones": [
-      "How do you spell your last name?",
-      "What's your last name?",
-      "How are you?",
-      "Where is your name?"
-     ],
-     "correcta": 0
-    },
-    {
-     "q": "¿Cuántas letras tiene la palabra 'bed'?",
-     "opciones": [
-      "2",
-      "3",
-      "4",
-      "5"
-     ],
-     "correcta": 1
-    },
-    {
-     "q": "¿Cuál de estas palabras es una pieza de la casa para dormir?",
-     "opciones": [
-      "mirror",
-      "carpet",
-      "pillow",
-      "speakers"
-     ],
-     "correcta": 2
-    },
-    {
-     "q": "¿Qué significa 'curtain'?",
-     "opciones": [
-      "cortina",
-      "alfombra",
-      "cuadro",
-      "cobija"
-     ],
-     "correcta": 0
-    },
-    {
-     "q": "¿Cuál de estas palabras empieza con la letra R?",
-     "opciones": [
-      "blanket",
-      "refrigerator",
-      "bookcase",
-      "drawers"
-     ],
-     "correcta": 1
-    }
-   ]
+    {"nivel": 1, "q": "¿Qué letra sigue después de la G?", "opciones": ["F", "H", "J", "K"], "correcta": 1},
+    {"nivel": 1, "q": "¿Qué significa 'bed'?", "opciones": ["cama", "mesa", "espejo", "cobija"], "correcta": 0},
+    {"nivel": 1, "q": "¿Qué significa 'mirror'?", "opciones": ["cortina", "alfombra", "espejo", "cuadro"], "correcta": 2},
+    {"nivel": 1, "q": "¿Cuál es la última letra del alfabeto?", "opciones": ["Y", "X", "W", "Z"], "correcta": 3},
+    {"nivel": 2, "q": "¿Cómo preguntas cómo se escribe tu apellido?", "opciones": ["How do you spell your last name?", "What's your last name?", "How do you say your name?", "How are you?"], "correcta": 0},
+    {"nivel": 2, "q": "¿Cuántas letras tiene la palabra 'table'?", "opciones": ["4", "5", "6", "3"], "correcta": 1},
+    {"nivel": 2, "q": "¿Cómo se dice 'cobija' en inglés?", "opciones": ["pillow", "carpet", "blanket", "curtain"], "correcta": 2},
+    {"nivel": 2, "q": "¿Qué palabra empieza con la letra R?", "opciones": ["cupboard", "drawers", "speakers", "refrigerator"], "correcta": 3},
+    {"nivel": 3, "q": "Alguien deletrea: P - I - L - L - O - W. ¿Qué palabra es?", "opciones": ["pillow", "picture", "table", "carpet"], "correcta": 0},
+    {"nivel": 3, "q": "¿Qué significa la palabra que se deletrea C - U - P - B - O - A - R - D?", "opciones": ["cortina", "alacena", "librero", "cajones"], "correcta": 1}
+   ],
+   "writing": {"prompt": "Escribe cómo se deletrea tu nombre y tres cosas que hay en tu casa.", "ejemplo": "My name is Ana: A - N - A.\nBed: B - E - D.\nTable: T - A - B - L - E."}
   },
   {
    "n": 3,
@@ -1105,87 +1100,18 @@ window.MEC_CONTENT = {
    ],
    "tarea": "Escribe el plural de 10 objetos que hay en tu casa y una oración con cada uno. Ejemplo: 'There are two boxes in my room.' Fíjate bien en cuáles llevan -es.",
    "practica": [
-    {
-     "q": "Plural de 'box'",
-     "opciones": [
-      "boxs",
-      "boxes",
-      "boxies",
-      "boxen"
-     ],
-     "correcta": 1
-    },
-    {
-     "q": "Plural de 'baby'",
-     "opciones": [
-      "babys",
-      "babyes",
-      "babies",
-      "babis"
-     ],
-     "correcta": 2
-    },
-    {
-     "q": "Plural de 'child'",
-     "opciones": [
-      "childs",
-      "childes",
-      "childrens",
-      "children"
-     ],
-     "correcta": 3
-    },
-    {
-     "q": "¿Cuál lleva 'an'?",
-     "opciones": [
-      "___ book",
-      "___ car",
-      "___ elephant",
-      "___ table"
-     ],
-     "correcta": 2
-    },
-    {
-     "q": "Plural de 'knife'",
-     "opciones": [
-      "knifes",
-      "knives",
-      "knifees",
-      "knife"
-     ],
-     "correcta": 1
-    },
-    {
-     "q": "Plural de 'toy'",
-     "opciones": [
-      "toys",
-      "toies",
-      "toyes",
-      "tooys"
-     ],
-     "correcta": 0
-    },
-    {
-     "q": "Plural de 'person'",
-     "opciones": [
-      "persons",
-      "personses",
-      "people",
-      "peoples"
-     ],
-     "correcta": 2
-    },
-    {
-     "q": "Plural de 'potato'",
-     "opciones": [
-      "potatos",
-      "potatoes",
-      "potatoies",
-      "potatox"
-     ],
-     "correcta": 1
-    }
-   ]
+    {"nivel": 1, "q": "Plural de 'book'", "opciones": ["bookes", "books", "bookies", "book"], "correcta": 1},
+    {"nivel": 1, "q": "Plural de 'car'", "opciones": ["cars", "cares", "caries", "car"], "correcta": 0},
+    {"nivel": 1, "q": "¿Qué significa 'a' en 'a book'?", "opciones": ["muchos", "el", "un / una (solo uno)", "los"], "correcta": 2},
+    {"nivel": 1, "q": "¿Cuál lleva 'an'?", "opciones": ["___ book", "___ car", "___ dog", "___ apple"], "correcta": 3},
+    {"nivel": 2, "q": "Plural de 'box'", "opciones": ["boxes", "boxs", "boxies", "box"], "correcta": 0},
+    {"nivel": 2, "q": "Plural de 'baby'", "opciones": ["babys", "babies", "babyes", "baby"], "correcta": 1},
+    {"nivel": 2, "q": "Plural de 'toy'", "opciones": ["toies", "toyes", "toys", "toy"], "correcta": 2},
+    {"nivel": 2, "q": "Plural de 'knife'", "opciones": ["knifes", "knifies", "knife", "knives"], "correcta": 3},
+    {"nivel": 3, "q": "Plural de 'child'", "opciones": ["children", "childs", "childes", "childrens"], "correcta": 0},
+    {"nivel": 3, "q": "¿Cuál oración es correcta?", "opciones": ["There are two womans.", "There are two women.", "There are two woman.", "There are two womens."], "correcta": 1}
+   ],
+   "writing": {"prompt": "Escribe cinco cosas que hay en tu casa, en plural.", "ejemplo": "two beds, three chairs, four boxes, two mirrors, five books"}
   },
   {
    "n": 4,
@@ -1430,87 +1356,18 @@ window.MEC_CONTENT = {
    ],
    "tarea": "Elige 10 verbos de la lista y escribe una oración con cada uno sobre tu casa o tu rutina. Ejemplo: 'I cook in the kitchen.' Marca los 5 verbos que más te costaron para repasarlos el lunes.",
    "practica": [
-    {
-     "q": "¿Qué significa 'wash'?",
-     "opciones": [
-      "lavar",
-      "limpiar",
-      "cocinar",
-      "romper"
-     ],
-     "correcta": 0
-    },
-    {
-     "q": "¿Cómo se dice 'dormir' en inglés?",
-     "opciones": [
-      "sing",
-      "sleep",
-      "swim",
-      "smell"
-     ],
-     "correcta": 1
-    },
-    {
-     "q": "¿Qué significa 'get up'?",
-     "opciones": [
-      "conseguir",
-      "darse",
-      "levantarse",
-      "subir"
-     ],
-     "correcta": 2
-    },
-    {
-     "q": "¿Cuál verbo se usa con la televisión?",
-     "opciones": [
-      "look",
-      "see",
-      "watch",
-      "wear"
-     ],
-     "correcta": 2
-    },
-    {
-     "q": "¿Cómo se dice 'comprar'?",
-     "opciones": [
-      "sell",
-      "buy",
-      "bring",
-      "take"
-     ],
-     "correcta": 1
-    },
-    {
-     "q": "¿Cuál verbo se usa con la ropa?",
-     "opciones": [
-      "wear",
-      "watch",
-      "wash",
-      "want"
-     ],
-     "correcta": 0
-    },
-    {
-     "q": "¿Qué significa 'forget'?",
-     "opciones": [
-      "encontrar",
-      "recordar",
-      "olvidar",
-      "perdonar"
-     ],
-     "correcta": 2
-    },
-    {
-     "q": "¿Cómo preguntas cómo se dice 'ventana' en inglés?",
-     "opciones": [
-      "What's your name?",
-      "How do you say 'ventana' in English?",
-      "How do you spell it?",
-      "What time is it?"
-     ],
-     "correcta": 1
-    }
-   ]
+    {"nivel": 1, "q": "¿Qué significa 'eat'?", "opciones": ["comer", "beber", "dormir", "correr"], "correcta": 0},
+    {"nivel": 1, "q": "¿Cómo se dice 'dormir'?", "opciones": ["sing", "sleep", "swim", "smell"], "correcta": 1},
+    {"nivel": 1, "q": "¿Qué significa 'cook'?", "opciones": ["limpiar", "comprar", "cocinar", "leer"], "correcta": 2},
+    {"nivel": 1, "q": "¿Cómo se dice 'leer'?", "opciones": ["write", "ride", "run", "read"], "correcta": 3},
+    {"nivel": 2, "q": "¿Qué significa 'wash'?", "opciones": ["lavar", "limpiar", "cocinar", "romper"], "correcta": 0},
+    {"nivel": 2, "q": "¿Qué significa 'get up'?", "opciones": ["subir", "levantarse", "conseguir", "dar"], "correcta": 1},
+    {"nivel": 2, "q": "¿Cuál verbo se usa con la televisión?", "opciones": ["look", "see", "watch", "wear"], "correcta": 2},
+    {"nivel": 2, "q": "¿Cómo se dice 'comprar'?", "opciones": ["sell", "bring", "take", "buy"], "correcta": 3},
+    {"nivel": 3, "q": "¿Cuál verbo se usa con la ropa?", "opciones": ["wear", "wash", "want", "watch"], "correcta": 0},
+    {"nivel": 3, "q": "Completa: 'I ___ in the kitchen.' (yo cocino)", "opciones": ["sleep", "cook", "swim", "study"], "correcta": 1}
+   ],
+   "writing": {"prompt": "Escribe cuatro oraciones sobre lo que haces en tu casa.", "ejemplo": "I cook in the kitchen.\nI sleep in my bedroom.\nI watch TV in the living room.\nI read a book."}
   },
   {
    "n": 5,
@@ -1561,15 +1418,18 @@ window.MEC_CONTENT = {
    ],
    "tarea": "Escribe 8 oraciones con el verbo to be: una con cada pronombre (I, you, he, she, it, we, they) y una sobre My English Coach. Ejemplo: 'She is my sister.' Revisa que uses am, is o are según la persona.",
    "practica": [
-    {"q": "I ___ a student.", "opciones": ["is", "am", "are", "be"], "correcta": 1},
-    {"q": "She ___ Shakira.", "opciones": ["are", "am", "is", "be"], "correcta": 2},
-    {"q": "They ___ Luis Miguel and Thalía.", "opciones": ["are", "is", "am", "be"], "correcta": 0},
-    {"q": "My dog ___ smart.", "opciones": ["are", "am", "be", "is"], "correcta": 3},
-    {"q": "We ___ in our English class.", "opciones": ["is", "are", "am", "be"], "correcta": 1},
-    {"q": "¿Qué pronombre usas para un gato o una cosa?", "opciones": ["he", "she", "it", "they"], "correcta": 2},
-    {"q": "My sisters ___ teachers.", "opciones": ["is", "am", "are", "be"], "correcta": 2},
-    {"q": "¿Qué significa 'bring'?", "opciones": ["comprar", "traer", "romper", "llegar"], "correcta": 1}
-   ]
+    {"nivel": 1, "q": "I ___ a student.", "opciones": ["is", "am", "are", "be"], "correcta": 1},
+    {"nivel": 1, "q": "She ___ Shakira.", "opciones": ["is", "are", "am", "be"], "correcta": 0},
+    {"nivel": 1, "q": "¿Qué significa 'they'?", "opciones": ["nosotros", "él", "ellos / ellas", "tú"], "correcta": 2},
+    {"nivel": 1, "q": "¿Qué significa 'bring'?", "opciones": ["comprar", "romper", "llegar", "traer"], "correcta": 3},
+    {"nivel": 2, "q": "They ___ Luis Miguel and Thalía.", "opciones": ["are", "is", "am", "be"], "correcta": 0},
+    {"nivel": 2, "q": "My dog ___ smart.", "opciones": ["are", "is", "am", "be"], "correcta": 1},
+    {"nivel": 2, "q": "¿Qué pronombre usas para un gato o una cosa?", "opciones": ["he", "she", "it", "they"], "correcta": 2},
+    {"nivel": 2, "q": "We ___ in our English class.", "opciones": ["is", "am", "be", "are"], "correcta": 3},
+    {"nivel": 3, "q": "My sisters ___ teachers.", "opciones": ["are", "is", "am", "be"], "correcta": 0},
+    {"nivel": 3, "q": "¿Cuál oración está bien?", "opciones": ["My father and my mom is at home.", "My father and my mom are at home.", "My father and my mom am at home.", "My father and my mom be at home."], "correcta": 1}
+   ],
+   "writing": {"prompt": "Preséntate y presenta a dos personas con el verbo to be.", "ejemplo": "I am Ana. I am from Mexico.\nShe is my sister. She is a teacher.\nHe is my friend Luis."}
   },
   {
    "n": 6,
@@ -1621,15 +1481,18 @@ window.MEC_CONTENT = {
    ],
    "tarea": "Contesta estas preguntas con respuesta corta y respuesta larga: Are you from Brazil? Is your teacher a man? Are you married? Is English your first language? Ejemplo: 'No, I am not. I am from Mexico.'",
    "practica": [
-    {"q": "¿Cuál es la pregunta de 'He is Ricky'?", "opciones": ["He is Ricky?", "Is he Ricky?", "Are he Ricky?", "Ricky is he?"], "correcta": 1},
-    {"q": "Are you from Mexico? (sí)", "opciones": ["Yes, I am.", "Yes, I is.", "Yes, you are.", "Yes, I are."], "correcta": 0},
-    {"q": "Is she a doctor? (no)", "opciones": ["No, she aren't.", "No, she not.", "No, she isn't.", "No, she am not."], "correcta": 2},
-    {"q": "'aren't' es la forma corta de…", "opciones": ["are not", "am not", "is not", "are no"], "correcta": 0},
-    {"q": "___ they Thalía and Luis?", "opciones": ["Is", "Am", "Be", "Are"], "correcta": 3},
-    {"q": "Am I a teacher? (sí, le contestas a tu maestro)", "opciones": ["Yes, I am.", "Yes, you are.", "Yes, he is.", "Yes, we are."], "correcta": 1},
-    {"q": "¿Cuál oración negativa es correcta?", "opciones": ["I amn't from Canada.", "I not from Canada.", "I am not from Canada.", "I isn't from Canada."], "correcta": 2},
-    {"q": "¿Qué significa 'draw'?", "opciones": ["beber", "dibujar", "bailar", "cocinar"], "correcta": 1}
-   ]
+    {"nivel": 1, "q": "'isn't' es la forma corta de…", "opciones": ["is now", "is not", "it is", "is no"], "correcta": 1},
+    {"nivel": 1, "q": "Are you from Mexico? (sí)", "opciones": ["Yes, I am.", "Yes, I is.", "Yes, you are.", "Yes, I are."], "correcta": 0},
+    {"nivel": 1, "q": "¿Qué significa 'Yes, she is'?", "opciones": ["No, ella no es", "Sí, él es", "Sí, ella es", "Sí, yo soy"], "correcta": 2},
+    {"nivel": 1, "q": "¿Qué significa 'draw'?", "opciones": ["beber", "bailar", "cocinar", "dibujar"], "correcta": 3},
+    {"nivel": 2, "q": "¿Cuál es la pregunta de 'He is Ricky'?", "opciones": ["Is he Ricky?", "He is Ricky?", "Are he Ricky?", "Ricky is he?"], "correcta": 0},
+    {"nivel": 2, "q": "Is she a doctor? (no)", "opciones": ["No, she aren't.", "No, she isn't.", "No, she not.", "No, she am not."], "correcta": 1},
+    {"nivel": 2, "q": "___ they Thalía and Luis?", "opciones": ["Is", "Am", "Are", "Be"], "correcta": 2},
+    {"nivel": 2, "q": "'aren't' es la forma corta de…", "opciones": ["am not", "is not", "are no", "are not"], "correcta": 3},
+    {"nivel": 3, "q": "Tu teacher pregunta: 'Am I a teacher?'. ¿Qué contestas?", "opciones": ["Yes, you are.", "Yes, I am.", "Yes, he is.", "Yes, we are."], "correcta": 0},
+    {"nivel": 3, "q": "¿Cuál oración negativa es correcta?", "opciones": ["I amn't from Canada.", "I am not from Canada.", "I not from Canada.", "I isn't from Canada."], "correcta": 1}
+   ],
+   "writing": {"prompt": "Escribe tres preguntas con el verbo to be y contéstalas.", "ejemplo": "Are you from Mexico? Yes, I am.\nIs your teacher a man? No, she isn't.\nAre you married? No, I am not."}
   },
   {
    "n": 7,
@@ -1696,15 +1559,18 @@ window.MEC_CONTENT = {
    ],
    "tarea": "Describe a tres personas con 3 adjetivos cada una: tu mejor amigo, alguien de tu familia y tú. Usa very, really o a little al menos una vez. Ejemplo: 'My sister is really funny, smart and a little shy.'",
    "practica": [
-    {"q": "¿Qué significa 'What's she like?'", "opciones": ["¿Qué le gusta?", "¿Cómo es ella?", "¿Dónde está ella?", "¿Quién es ella?"], "correcta": 1},
-    {"q": "¿Qué significa 'shy'?", "opciones": ["tímido", "serio", "chistoso", "alto"], "correcta": 0},
-    {"q": "'She is' en forma corta es…", "opciones": ["Shes", "She'is", "She's", "S'he"], "correcta": 2},
-    {"q": "¿Cómo se dice 'inteligente'?", "opciones": ["nice", "smart", "funny", "friendly"], "correcta": 1},
-    {"q": "He is ___ tall. (muy)", "opciones": ["a little", "very", "much", "many"], "correcta": 1},
-    {"q": "¿Cuál oración está bien?", "opciones": ["She smart is.", "Is smart she.", "She is smart.", "She are smart."], "correcta": 2},
-    {"q": "'They are' en forma corta es…", "opciones": ["They're", "Their", "There", "They's"], "correcta": 0},
-    {"q": "¿Qué significa 'forget'?", "opciones": ["encontrar", "dar", "olvidar", "volar"], "correcta": 2}
-   ]
+    {"nivel": 1, "q": "¿Qué significa 'tall'?", "opciones": ["alto", "bajo", "delgado", "serio"], "correcta": 0},
+    {"nivel": 1, "q": "¿Qué significa 'shy'?", "opciones": ["serio", "tímido", "chistoso", "alto"], "correcta": 1},
+    {"nivel": 1, "q": "¿Cómo se dice 'inteligente'?", "opciones": ["nice", "funny", "smart", "friendly"], "correcta": 2},
+    {"nivel": 1, "q": "¿Qué significa 'forget'?", "opciones": ["encontrar", "dar", "volar", "olvidar"], "correcta": 3},
+    {"nivel": 2, "q": "¿Qué significa 'What's she like?'", "opciones": ["¿Cómo es ella?", "¿Qué le gusta?", "¿Dónde está ella?", "¿Quién es ella?"], "correcta": 0},
+    {"nivel": 2, "q": "'She is' en forma corta es…", "opciones": ["Shes", "She's", "She'is", "S'he"], "correcta": 1},
+    {"nivel": 2, "q": "He is ___ tall. (muy)", "opciones": ["a little", "much", "very", "many"], "correcta": 2},
+    {"nivel": 2, "q": "'They are' en forma corta es…", "opciones": ["Their", "There", "They's", "They're"], "correcta": 3},
+    {"nivel": 3, "q": "¿Cuál oración está bien?", "opciones": ["She is smart.", "She smart is.", "Is smart she.", "She are smart."], "correcta": 0},
+    {"nivel": 3, "q": "¿Cómo dices que alguien es 'un poco bajo'?", "opciones": ["He is very short.", "He is a little short.", "He is really tall.", "He is short a little."], "correcta": 1}
+   ],
+   "writing": {"prompt": "Describe a tu mejor amigo o amiga con tres adjetivos.", "ejemplo": "My best friend is Laura.\nShe is very funny, smart and a little shy."}
   },
   {
    "n": 8,
@@ -1760,15 +1626,18 @@ window.MEC_CONTENT = {
    ],
    "tarea": "Escucha la canción con el código QR de tu manual (página 9) y escribe 5 pares de opuestos que escuches o que aprendiste en la semana. Luego escribe una oración con cada uno. Ejemplo: 'My brother is tall, but I am short.'",
    "practica": [
-    {"q": "¿Cuál es el opuesto de 'tall'?", "opciones": ["short", "slim", "old", "weak"], "correcta": 0},
-    {"q": "¿Cuál es el opuesto de 'happy'?", "opciones": ["shy", "boring", "sad", "rude"], "correcta": 2},
-    {"q": "¿Cuál es el opuesto de 'young'?", "opciones": ["new", "old", "short", "lazy"], "correcta": 1},
-    {"q": "¿Cuál es el opuesto de 'interesting'?", "opciones": ["funny", "serious", "boring", "ugly"], "correcta": 2},
-    {"q": "En la canción, ¿cuál es el opuesto de 'stop'?", "opciones": ["no", "go", "low", "goodbye"], "correcta": 1},
-    {"q": "¿Qué significa 'lazy'?", "opciones": ["flojo", "trabajador", "débil", "grosero"], "correcta": 0},
-    {"q": "¿Cuál es el opuesto de 'strong'?", "opciones": ["slim", "weak", "short", "sad"], "correcta": 1},
-    {"q": "¿Qué significa 'need'?", "opciones": ["leer", "correr", "necesitar", "gustar"], "correcta": 2}
-   ]
+    {"nivel": 1, "q": "¿Cuál es el opuesto de 'tall'?", "opciones": ["slim", "short", "old", "weak"], "correcta": 1},
+    {"nivel": 1, "q": "¿Cuál es el opuesto de 'happy'?", "opciones": ["sad", "shy", "boring", "rude"], "correcta": 0},
+    {"nivel": 1, "q": "¿Cuál es el opuesto de 'yes'?", "opciones": ["go", "low", "no", "hello"], "correcta": 2},
+    {"nivel": 1, "q": "¿Qué significa 'need'?", "opciones": ["leer", "correr", "gustar", "necesitar"], "correcta": 3},
+    {"nivel": 2, "q": "¿Cuál es el opuesto de 'young'?", "opciones": ["old", "new", "short", "lazy"], "correcta": 0},
+    {"nivel": 2, "q": "¿Cuál es el opuesto de 'interesting'?", "opciones": ["funny", "boring", "serious", "ugly"], "correcta": 1},
+    {"nivel": 2, "q": "En la canción, ¿cuál es el opuesto de 'stop'?", "opciones": ["no", "low", "go", "goodbye"], "correcta": 2},
+    {"nivel": 2, "q": "¿Qué significa 'lazy'?", "opciones": ["trabajador", "débil", "grosero", "flojo"], "correcta": 3},
+    {"nivel": 3, "q": "¿Cuál es el opuesto de 'strong'?", "opciones": ["weak", "slim", "short", "sad"], "correcta": 0},
+    {"nivel": 3, "q": "Completa: 'My brother is tall, but I am ___.'", "opciones": ["tall", "short", "old", "happy"], "correcta": 1}
+   ],
+   "writing": {"prompt": "Escribe cuatro oraciones con palabras opuestas.", "ejemplo": "My brother is tall, but I am short.\nMy dog is old, but my cat is young.\nToday I am happy, not sad."}
   }
  ]
 };
@@ -2016,7 +1885,18 @@ window.MEC_MANUAL = {
   var PROMO_IMG = window.MEC_PROMO_IMG || PROMO.imagen;
   var KEY = "mec_store_v3";
   var START = new Date(2026, 11, 7); // lunes de arranque del Básico 1
-  var COLORS = ["#E53935", "#F57C00", "#43A047", "#00897B", "#1E88E5", "#3949AB", "#8E24AA", "#D81B60"];
+  var COLORS = ["#E53935", "#F57C00", "#43A047", "#00897B", "#1E88E5", "#3949AB", "#8E24AA", "#D81B60",
+    "linear-gradient(135deg, #7F5AF0, #2CB1FF)", "linear-gradient(135deg, #FF6B6B, #FFB86B)", "linear-gradient(135deg, #11998E, #38EF7D)", "linear-gradient(135deg, #FC466B, #3F5EFB)",
+    "linear-gradient(135deg, #F7971E, #FFD200)", "linear-gradient(135deg, #00C6FF, #0072FF)", "linear-gradient(135deg, #8E2DE2, #4A00E0)", "linear-gradient(135deg, #F857A6, #FF5858)"];
+  // Temas de color: [id, nombre, vista previa]. Cada uno tiene versión de día y de noche en el CSS.
+  var THEMES = [
+    ["clasico", "Clásico", "linear-gradient(135deg, #000060, #14148f 55%, #d4a94a)"],
+    ["espacial", "Espacial", "radial-gradient(circle at 25% 30%, #fff 0 1px, transparent 1.6px), radial-gradient(circle at 70% 65%, #fff 0 1.2px, transparent 1.8px), radial-gradient(circle at 80% 20%, #fff 0 0.8px, transparent 1.4px), linear-gradient(135deg, #1a1260, #6a4cff 60%, #ff4f9a)"],
+    ["oceano", "Océano", "linear-gradient(135deg, #063a4a, #19b3b9 60%, #8ff0e8)"],
+    ["atardecer", "Atardecer", "linear-gradient(135deg, #6b2a7a, #e8456f 50%, #ffb05c)"],
+    ["bosque", "Bosque", "radial-gradient(circle at 70% 30%, rgba(255, 240, 150, 0.9) 0 1.5px, transparent 2.4px), linear-gradient(135deg, #0f3527, #3aa76d 60%, #c6f0d4)"],
+    ["sakura", "Sakura", "radial-gradient(circle at 30% 70%, #ffd1e0 0 2px, transparent 3px), linear-gradient(135deg, #6e1a45, #f07aa6 60%, #ffd1e0)"]
+  ];
   var MAN = window.MEC_MANUAL || null;
   var FS = [1, 1.15, 1.3], FS_NAMES = ["Normal", "Grande", "Muy grande"];
   var GOALS = ["Viajar", "Trabajo", "Estudios", "Hablar con confianza", "Certificarme", "Por gusto"];
@@ -2055,7 +1935,9 @@ window.MEC_MANUAL = {
     trophy: '<path d="M8 4h8v5a4 4 0 0 1-8 0z"/><path d="M8 6H5a3 3 0 0 0 3 4M16 6h3a3 3 0 0 1-3 4M12 13v5M8 20h8"/>',
     idea: '<path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z"/>',
     music: '<path d="M9 18V5l11-2v13"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="17.5" cy="16" r="2.5"/>',
-    heart: '<path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/>'
+    heart: '<path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/>',
+    share: '<path d="M12 3v12M8 7l4-4 4 4"/><path d="M6 11H5a1 1 0 0 0-1 1v8a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-8a1 1 0 0 0-1-1h-1"/>',
+    plussq: '<rect x="4" y="4" width="16" height="16" rx="4"/><path d="M12 8.5v7M8.5 12h7"/>'
   };
   // Íconos que el alumno puede elegir para su perfil ("" = su inicial, "mec" = el logo de la escuela)
   var AVATARS = ["", "mec", "book", "chat", "star", "globe", "headphones", "pencil", "plane", "trophy", "idea", "music", "heart"];
@@ -2068,8 +1950,7 @@ window.MEC_MANUAL = {
     "Si un día no puedes ir, avísale a tu coordinadora de aula y repasa la clase aquí.",
     "Di en voz alta las palabras nuevas: tu boca también necesita practicar.",
     "Tu constancia de hoy es tu inglés de mañana.",
-    "Haz la tarea el mismo día de la clase, cuando todo está fresco.",
-    "Pregunta todo lo que no entiendas: tu coach está para ayudarte.",
+    "Pregunta todo lo que no entiendas: tu teacher está para ayudarte.",
     "Ponte una meta pequeña esta semana: no faltar a ninguna clase.",
     "Escucha una canción en inglés y busca tres palabras que ya conoces.",
     "Practica con alguien de tu grupo: aprender acompañado es más fácil.",
@@ -2078,9 +1959,35 @@ window.MEC_MANUAL = {
     "Antes de tu clase, repasa el vocabulario de la anterior. Vas a llegar con ventaja.",
     "Los días que no tienes ganas son los que más cuentan. ¡Entra a tu clase!",
     "Celebra lo que ya sabes decir en inglés: hace poco no lo sabías.",
-    "Escribe una frase en inglés sobre tu día. Corta, sencilla, tuya.",
     "Tu meta te espera del otro lado de la práctica.",
-    "Hoy es un buen día para aprender algo nuevo. Nos vemos en clase."
+    "Hoy es un buen día para aprender algo nuevo. ¡Nos vemos en clase!",
+    "No tienes que ser perfecto, solo constante. Eso es lo que hace la diferencia.",
+    "Empezar desde cero es valiente. Ya diste el paso más difícil: inscribirte.",
+    "Tu grupo te espera: cada clase es mejor cuando estás ahí.",
+    "¿Te costó la clase de hoy? Es señal de que estás aprendiendo. Sigue así.",
+    "Un idioma se aprende como se camina: paso a paso, y todos los días un poquito.",
+    "Piensa en por qué empezaste. Esa razón sigue ahí, esperándote.",
+    "Hoy puedes decir cosas en inglés que el mes pasado no podías. ¡Eso es avance!",
+    "Si te sientes atorado, no te rindas: habla con tu teacher, para eso estamos.",
+    "Faltar una clase hace que la siguiente cueste más. ¡No te la pierdas!",
+    "Tu esfuerzo de hoy se va a notar en tu próxima conversación en inglés.",
+    "Aprender inglés es un regalo que te haces a ti. ¡Date ese gusto hoy!",
+    "Cada 'hello' que dices con confianza es una pequeña victoria.",
+    "Está bien ir despacio. Lo importante es no detenerse.",
+    "Practica cinco palabras mientras te tomas un café. Así de fácil.",
+    "Tu teacher y tu coordinadora creen en ti. ¡Nosotros también!",
+    "La práctica de 10 preguntas te toma unos minutos y te deja la clase bien fresca.",
+    "Escribir aunque sea una línea en inglés al día entrena tu cerebro.",
+    "Imagina tu primer viaje o tu primera entrevista en inglés. Cada clase te acerca.",
+    "Llega a tiempo a tu clase: los primeros minutos son de los mejores.",
+    "Sonríe cuando practiques: aprender también puede ser divertido.",
+    "Si hoy fue un día pesado, una clase de inglés puede ser tu momento para ti.",
+    "Repite, repite, repite. Así se vuelve natural.",
+    "Aprender un idioma es de valientes. Y tú lo estás haciendo.",
+    "Una semana completa sin faltar se siente increíble. ¡Vamos por ella!",
+    "Las dudas que tienes hoy son las respuestas que vas a tener mañana.",
+    "No importa cuántas veces te equivoques, importa que sigas intentando.",
+    "Tu versión que habla inglés está más cerca de lo que crees. ¡Sigue!"
   ];
   function icon(n, cls) { return '<svg class="i ' + (cls || "") + '" viewBox="0 0 24 24" aria-hidden="true">' + P[n] + "</svg>"; }
 
@@ -2159,8 +2066,10 @@ window.MEC_MANUAL = {
   function applyMode() {
     var m = currentMode();
     document.documentElement.setAttribute("data-mode", m);
+    var th = store.theme;
+    if (th && th !== "clasico") document.documentElement.setAttribute("data-theme", th); else document.documentElement.removeAttribute("data-theme");
     var mt = document.querySelector('meta[name="theme-color"]');
-    if (mt) mt.setAttribute("content", m === "dark" ? "#0a0a0d" : "#ffffff");
+    if (mt) mt.setAttribute("content", getComputedStyle(document.documentElement).getPropertyValue("--bg").trim() || (m === "dark" ? "#0a0a0d" : "#ffffff"));
     return m;
   }
   var lastOpen = -1;
@@ -2337,7 +2246,86 @@ window.MEC_MANUAL = {
     document.body.appendChild(el);
     el.querySelector("#privx").focus();
   }
-  document.addEventListener("click", function (e) { if (e.target.closest && e.target.closest("[data-privacy]")) { e.preventDefault(); showPrivacy(); } });
+  document.addEventListener("click", function (e) {
+    if (!e.target.closest) return;
+    if (e.target.closest("[data-privacy]")) { e.preventDefault(); showPrivacy(); }
+    else if (e.target.closest("[data-install]")) { e.preventDefault(); showInstall(); }
+    else if (e.target.closest("[data-tour]")) { e.preventDefault(); showTour(); }
+  });
+
+  // ---------- tutorial de la app ----------
+  var TOUR = [
+    ["home", "¡Te damos la bienvenida!", "Esta es tu app para repasar tus clases de inglés. En un minuto te enseñamos lo básico."],
+    ["book", "Tu clase del día", "En Inicio aparece la clase de hoy. Ábrela para ver el vocabulario y toca la bocina para escuchar cómo se pronuncia."],
+    ["check", "Practica y escribe", "Cada clase tiene una Práctica de 10 preguntas, de fácil a reto, y un Writing opcional para escribir en inglés. Tu tarea sigue siendo la de tu manual."],
+    ["manual", "Tu manual", "En Manual tienes todas las páginas de tu libro, con sus audios y códigos QR, también sin internet si ya las abriste."],
+    ["user", "Hazla tuya", "En Perfil eliges cómo te llamamos, tu ícono, tu color y un tema: Espacial, Océano, Atardecer y más, de día y de noche."],
+    ["chat", "¿Necesitas ayuda?", "El botón verde de WhatsApp te comunica con nosotros. Si olvidas tu contraseña, tu coordinadora de aula te la restablece."],
+    ["star", "Instálala en tu teléfono", "Ponla en tu pantalla de inicio para abrirla como cualquier app. Puedes volver a ver este tutorial en tu Perfil."]
+  ];
+  function showTour() {
+    if (document.querySelector(".tour")) return;
+    var i = 0, el = document.createElement("div");
+    el.className = "tour"; el.setAttribute("role", "dialog"); el.setAttribute("aria-modal", "true"); el.setAttribute("aria-label", "Tutorial de la app");
+    function done() { if (state) { state.tourDone = true; save(); } el.classList.add("out"); setTimeout(function () { el.remove(); }, 240); }
+    function draw() {
+      var s = TOUR[i], last = i === TOUR.length - 1;
+      el.innerHTML = '<div class="tour-card"><div class="tour-ic">' + icon(s[0]) + "</div><h2>" + esc(s[1]) + "</h2><p>" + esc(s[2]) + "</p>" +
+        '<div class="dots">' + TOUR.map(function (_, k) { return '<i class="' + (k === i ? "on" : "") + '"></i>'; }).join("") + "</div>" +
+        (last ? '<button class="btn gold" id="tinst" type="button">Ver cómo instalarla</button><div style="height:10px"></div>' : "") +
+        '<div class="tour-btns"><button class="btn ghost" id="tskip" type="button">' + (i === 0 ? "Saltar" : "Atrás") + '</button><button class="btn" id="tnext" type="button">' + (last ? "¡Empezar!" : "Siguiente") + "</button></div></div>";
+      el.querySelector("#tnext").addEventListener("click", function () { if (last) done(); else { i++; draw(); } });
+      el.querySelector("#tskip").addEventListener("click", function () { if (i === 0) done(); else { i--; draw(); } });
+      var ti = el.querySelector("#tinst"); if (ti) ti.addEventListener("click", function () { done(); setTimeout(showInstall, 260); });
+      el.querySelector("#tnext").focus();
+    }
+    draw(); document.body.appendChild(el);
+  }
+
+  // ---------- guía para instalar la app ----------
+  var installEvt = null;
+  window.addEventListener("beforeinstallprompt", function (e) { e.preventDefault(); installEvt = e; });
+  function isIOS() { return /iphone|ipad|ipod/i.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1); }
+  function isStandalone() { return (window.matchMedia && matchMedia("(display-mode: standalone)").matches) || navigator.standalone === true; }
+  function showInstall(os) {
+    var old = document.querySelector(".privacy"); if (old) old.remove();
+    os = os || (isIOS() ? "ios" : "android");
+    var url = location.host + (location.pathname === "/" ? "" : location.pathname.replace(/index\.html$/, ""));
+    var k = function (ic, txt) { return '<span class="k">' + (ic ? icon(ic) : "") + esc(txt) + "</span>"; };
+    var ios = [
+      "Abre <b>" + esc(url) + "</b> en <b>Safari</b>.",
+      "Toca el botón " + k("share", "Compartir") + ". Si no lo ves, toca primero " + k("", "···") + " en la barra de abajo.",
+      "Desliza hacia abajo y toca " + k("plussq", "Agregar a pantalla de inicio") + ".",
+      "Deja el nombre <b>My English</b> y toca " + k("", "Agregar") + ".",
+      "Abre la app desde el ícono nuevo en tu pantalla. <b>Entra siempre desde ahí</b> para que no se pierda tu avance."
+    ];
+    var android = [
+      "Abre <b>" + esc(url) + "</b> en <b>Chrome</b>.",
+      "Toca los tres puntos " + k("", "⋮") + " arriba a la derecha.",
+      "Toca " + k("plussq", "Instalar app") + " o " + k("", "Agregar a la pantalla principal") + ".",
+      "Confirma con " + k("", "Instalar") + ".",
+      "Abre la app desde el ícono nuevo en tu pantalla. <b>Entra siempre desde ahí</b> para que no se pierda tu avance."
+    ];
+    var el = document.createElement("div");
+    el.className = "privacy"; el.setAttribute("role", "dialog"); el.setAttribute("aria-modal", "true"); el.setAttribute("aria-label", "Cómo instalar la app");
+    el.innerHTML = '<div class="privacy-in"><div class="privacy-top"><button class="icon-btn" type="button" id="privx" aria-label="Cerrar">' + icon("close") + "</button></div>" +
+      '<p class="eyebrow">My English Coach App</p><h1>Instala la app</h1><p class="muted">Queda en tu pantalla de inicio como cualquier otra app. No ocupa casi espacio.</p>' +
+      (isStandalone() ? '<div class="note" style="margin-top:14px"><b>¡Listo!</b> Ya estás usando la app instalada.</div>' : "") +
+      (installEvt && !isStandalone() ? '<button class="btn gold iconed" id="instnow" style="margin-top:16px">' + icon("plussq") + "Instalar ahora</button>" : "") +
+      '<div class="seg os-tabs" id="ostabs"><button data-os="ios" class="' + (os === "ios" ? "on" : "") + '">iPhone</button><button data-os="android" class="' + (os === "android" ? "on" : "") + '">Android</button></div>' +
+      '<ol class="steps">' + (os === "ios" ? ios : android).map(function (s) { return "<li>" + s + "</li>"; }).join("") + "</ol>" +
+      '<div class="note">' + (os === "ios" ? "En iPhone, la app instalada guarda su propio avance, aparte de Safari. Por eso conviene instalarla desde el primer día y usar siempre el ícono." :
+        "Si no aparece la opción de instalar, actualiza Chrome desde la Play Store y vuelve a intentarlo.") + "</div>" +
+      '<p class="hint" style="text-align:center;margin-top:18px">¿Te atoraste? Escríbele a tu coordinadora de aula y te ayuda.</p></div>';
+    function close() { el.classList.add("out"); document.removeEventListener("keydown", onKey); setTimeout(function () { el.remove(); }, 240); }
+    function onKey(e) { if (e.key === "Escape") close(); }
+    el.querySelector("#privx").addEventListener("click", close);
+    el.querySelector("#ostabs").addEventListener("click", function (e) { var b = e.target.closest("button"); if (b) { el.remove(); showInstall(b.dataset.os); } });
+    var inow = el.querySelector("#instnow");
+    if (inow) inow.addEventListener("click", function () { installEvt.prompt(); installEvt.userChoice.then(function () { installEvt = null; close(); }); });
+    document.addEventListener("keydown", onKey);
+    document.body.appendChild(el);
+  }
   function longAway() {
     var hrs = PROMO.horas || 6;
     return !store.lastActive || Date.now() - store.lastActive > hrs * 3600000;
@@ -2429,7 +2417,7 @@ window.MEC_MANUAL = {
       '<div id="err" class="err" role="alert">' + esc(ui.error) + '</div><div style="height:18px"></div>' +
       '<button class="btn" id="go" type="submit">Entrar</button></form>' +
       '<p class="hint" style="text-align:center;margin-top:18px">¿Olvidaste tu contraseña?<br><a id="forgot" target="_blank" rel="noopener" style="color:var(--gold-text);font-weight:600"></a></p>' +
-      '<p class="hint" style="text-align:center;margin-top:10px"><button type="button" class="linkish" data-privacy>Aviso de privacidad</button></p>';
+      '<p class="hint" style="text-align:center;margin-top:10px"><button type="button" class="linkish" data-install>¿Cómo instalo la app?</button> · <button type="button" class="linkish" data-privacy>Aviso de privacidad</button></p>';
     bindBrandbar();
     var pw = document.getElementById("pw"), mat = document.getElementById("mat");
     function updateForgot() {
@@ -2507,15 +2495,15 @@ window.MEC_MANUAL = {
   }
 
   function statusChips(c) {
-    var t = !!state.tasks[c.n], s = state.scores[c.n];
-    return '<div class="status"><span class="st' + (t ? " ok" : "") + '">' + (t ? icon("check") : "") + "Tarea " + (t ? "lista" : "pendiente") + "</span>" +
+    var t = !!(state.writing && state.writing[c.n]), s = state.scores[c.n];
+    return '<div class="status"><span class="st' + (t ? " ok" : "") + '">' + (t ? icon("check") : "") + "Writing " + (t ? "listo" : "opcional") + "</span>" +
       '<span class="st' + (s != null ? " ok" : "") + '">' + (s != null ? icon("check") + "Práctica " + s + "%" : "Práctica pendiente") + "</span></div>";
   }
 
   function renderHome() {
     var p = state.profile, tn = todayNum();
     var wk = curWeek(), wcl = weekClasses(wk);
-    var done = wcl.filter(function (c) { return state.tasks[c.n]; }).length;
+    var done = wcl.filter(function (c) { return state.scores[c.n] != null; }).length;
     var current = tn >= 1 && tn <= C.clases.length ? classByNum(tn) : null;
     var plus = '<svg class="plus" viewBox="0 0 24 24"><path d="M12 2v20M2 12h20"/></svg><svg class="plus b" viewBox="0 0 24 24"><path d="M12 2v20M2 12h20"/></svg>';
     var hero;
@@ -2531,21 +2519,21 @@ window.MEC_MANUAL = {
       hero = '<div class="hero">' + plus + '<span class="pill">Pronto</span><h2>Tu curso empieza el lunes 7 de diciembre</h2><p class="sub">Aquí verás tu clase del día.</p></div>';
     }
     var week = wcl.map(function (c) {
-      var un = isUnlocked(c.n), cls = state.tasks[c.n] ? "done" : c.n === tn ? "today" : un ? "" : "locked";
+      var un = isUnlocked(c.n), cls = state.scores[c.n] != null ? "done" : c.n === tn ? "today" : un ? "" : "locked";
       return '<button class="day" data-open="' + c.n + '"' + (un ? "" : " disabled") + '><span>' + DAYS_SHORT[c.dia] + '</span><span class="node ' + cls + '">' +
-        (state.tasks[c.n] ? icon("check") : c.n) + "</span></button>";
+        (state.scores[c.n] != null ? icon("check") : c.n) + "</span></button>";
     }).join("");
 
     app.innerHTML = brandbar() +
       '<p class="eyebrow">' + (account.cargo ? esc(account.cargo) : esc(C.nivel) + " · Semana " + wk) + (DEMO ? " · Vista previa" : "") + "</p>" +
       '<h1 style="margin:8px 0 18px">' + greeting() + ",<br>" + esc(p.name) + "</h1>" +
       (account.cargo ? '<div class="card" style="margin-bottom:18px"><h3>Vista de ' + esc(account.vista || "dirección") + '</h3><p class="muted" style="margin-top:6px">Todas las clases, las prácticas y el manual están abiertos, tal como los ven los alumnos.</p></div>' : "") + hero + tipCard() +
-      '<div class="card"><div class="row-between"><h3>Tu semana</h3><span class="muted" style="font-size:14px">' + done + " de " + wcl.length + " tareas</span></div>" +
+      '<div class="card"><div class="row-between"><h3>Tu semana</h3><span class="muted" style="font-size:14px">' + done + " de " + wcl.length + " prácticas</span></div>" +
       '<div class="bar" role="progressbar" aria-valuemin="0" aria-valuemax="' + wcl.length + '" aria-valuenow="' + done + '"><i style="width:' + Math.round((done / wcl.length) * 100) + '%"></i></div>' +
       '<div class="week">' + week + "</div></div>" + socialBlock() + nav();
 
     bindBrandbar(); bindNav(); bindOpen();
-    if (ui.promoDue) { ui.promoDue = false; setTimeout(showPromo, 450); }
+    if (!state.tourDone && !DEMO) setTimeout(showTour, 500); else if (ui.promoDue) { ui.promoDue = false; setTimeout(showPromo, 450); }
     var go = app.querySelector("[data-nav-to]");
     if (go) go.addEventListener("click", function () { ui.screen = "classes"; render(); });
     var more = document.getElementById("tipmore");
@@ -2575,7 +2563,7 @@ window.MEC_MANUAL = {
     app.innerHTML = brandbar() + '<h1 style="margin-bottom:6px">Mis clases</h1><p class="muted" style="margin-bottom:20px">' + esc(C.nivel) + " · Semana " + curWeek() + "</p>" +
       C.clases.map(function (c) {
         var un = isUnlocked(c.n), today = c.n === tn, head = (c.n - 1) % 4 === 0 && lastWeek() > 1 ? '<p class="group-title">Semana ' + weekOf(c.n) + "</p>" : "";
-        var sub = un ? esc(c.dia) + " · " + (state.tasks[c.n] ? "Tarea lista" : "Tarea pendiente") + (state.scores[c.n] != null ? " · Práctica " + state.scores[c.n] + "%" : "") : esc(opensLabel(c.n));
+        var sub = un ? esc(c.dia) + " · " + (state.scores[c.n] != null ? "Práctica " + state.scores[c.n] + "%" : "Práctica pendiente") + (state.writing && state.writing[c.n] ? " · Writing listo" : "") : esc(opensLabel(c.n));
         return head + '<button class="class-row' + (today ? " today" : "") + (un ? "" : " locked") + '" data-open="' + c.n + '"' + (un ? "" : " disabled") + '>' +
           '<span class="class-num">' + (un ? c.n : icon("lock")) + '</span><span class="class-meta"><div class="t">' + esc(c.titulo_es) + '</div><div class="s">' + sub + "</div></span>" +
           (un ? '<span class="chev">' + icon("chev") + "</span>" : "") + "</button>";
@@ -2609,16 +2597,19 @@ window.MEC_MANUAL = {
     var head = '<div class="reader-top"><button class="back" id="back">' + icon("back") + "Mis clases</button>" + fsButton() + "</div>" +
       '<div class="class-head"><div class="big">Clase ' + c.n + " · " + esc(c.dia) + "</div><h1 style=\"margin-top:6px\">" + esc(c.titulo_es) + '</h1><p class="muted" style="margin-top:4px">' + esc(c.titulo) + "</p>" +
       (MAN && c.pagina ? '<button class="btn ghost iconed man-link" id="toman">' + icon("manual") + "Ver en mi manual · página " + c.pagina + "</button>" : "") + "</div>" +
-      '<div class="tabs" role="tablist">' + [["vocab", "Vocabulario"], ["tarea", "Tarea"], ["practica", "Práctica"]].map(function (t) {
+      '<div class="tabs" role="tablist">' + [["vocab", "Vocabulario"], ["practica", "Práctica"], ["tarea", "Writing"]].map(function (t) {
         return '<button class="tab' + (ui.tab === t[0] ? " on" : "") + '" role="tab" aria-selected="' + (ui.tab === t[0]) + '" data-tab="' + t[0] + '">' + t[1] + "</button>";
       }).join("") + "</div>";
     var body = "";
     if (ui.tab === "vocab") body = vocabHTML(c);
     else if (ui.tab === "tarea") {
-      var d = !!state.tasks[c.n];
-      body = '<div class="card" style="margin-top:14px"><p class="eyebrow">Tarea de hoy</p><p style="margin-top:8px;font-size:17px">' + esc(c.tarea) + "</p></div>" +
-        '<button class="task-box' + (d ? " done" : "") + '" id="tdone"><span class="check">' + icon("check") + "</span><span><b>" + (d ? "¡Tarea terminada!" : "Marcar como hecha") +
-        '</b><div class="muted" style="font-size:14px;margin-top:2px">' + (d ? "Toca de nuevo si quieres desmarcarla." : "Hazla en tu cuaderno y márcala aquí.") + "</div></span></button>";
+      var w = c.writing || { prompt: c.tarea, ejemplo: "" }, saved = (state.writing && state.writing[c.n]) || "";
+      body = '<div class="card" style="margin-top:14px"><p class="eyebrow">Writing · opcional</p>' +
+        '<p class="muted" style="margin-top:6px;font-size:14px">Tu tarea es la de tu manual. Esto es un extra para practicar tu inglés escribiendo.</p>' +
+        '<p style="margin-top:12px;font-size:17px;font-weight:600">' + esc(w.prompt) + "</p>" +
+        (w.ejemplo ? '<p class="muted" style="margin-top:12px;font-size:13px;font-weight:600">EJEMPLO</p><div class="example">' + esc(w.ejemplo) + "</div>" : "") +
+        '<textarea class="wr" id="wtext" placeholder="Escribe aquí en inglés…" autocapitalize="sentences" spellcheck="true">' + esc(saved) + '</textarea><p class="wcount" id="wcount"></p>' +
+        '<button class="btn" id="wsave">' + (saved ? "Guardar cambios" : "Guardar mi writing") + "</button></div>";
     } else body = '<div style="margin-top:14px">' + quizHTML(c) + "</div>";
     app.innerHTML = head + body + nav();
     document.getElementById("back").addEventListener("click", function () { ui.screen = "classes"; ui.quiz = null; render(); });
@@ -2628,7 +2619,17 @@ window.MEC_MANUAL = {
     [].forEach.call(app.querySelectorAll("[data-tab]"), function (b) { b.addEventListener("click", function () { ui.tab = b.dataset.tab; if (ui.tab !== "practica") ui.quiz = null; render(); }); });
     [].forEach.call(app.querySelectorAll("[data-say]"), function (b) { b.addEventListener("click", function () { say(b.dataset.say); }); });
     var td = document.getElementById("tdone");
-    if (td) td.addEventListener("click", function () { state.tasks[c.n] = !state.tasks[c.n]; save(); if (state.tasks[c.n]) toast("¡Bien hecho!"); render(true); });
+    if (td) td.addEventListener("click", function () { state.tasks[c.n] = !state.tasks[c.n]; save(); render(true); });
+    var wt = document.getElementById("wtext");
+    if (wt) {
+      var wc = function () { var n = (wt.value.trim().match(/\S+/g) || []).length; document.getElementById("wcount").textContent = n + (n === 1 ? " palabra" : " palabras"); };
+      wc(); wt.addEventListener("input", wc);
+      document.getElementById("wsave").addEventListener("click", function () {
+        var v = wt.value.trim(); state.writing = state.writing || {};
+        if (v) { state.writing[c.n] = v; toast("¡Guardado! Si quieres, muéstraselo a tu teacher."); } else { delete state.writing[c.n]; toast("Writing borrado"); }
+        save(); render(true);
+      });
+    }
     bindNav(); bindQuiz(c);
   }
 
@@ -2692,7 +2693,7 @@ window.MEC_MANUAL = {
     var q = ui.quiz, n = c.practica.length;
     if (!q) {
       var best = state.scores[c.n];
-      return '<div class="card" style="text-align:center"><p class="eyebrow">Práctica</p><p style="margin:10px 0 18px;font-size:17px">' + n + " preguntas sobre lo que viste en clase." +
+      return '<div class="card" style="text-align:center"><p class="eyebrow">Práctica</p><p style="margin:10px 0 18px;font-size:17px">' + n + " preguntas sobre lo que viste en clase, de fácil a reto." +
         (best != null ? '<br><span class="muted">Tu mejor resultado: ' + best + "%</span>" : "") + '</p><button class="btn" id="qstart">' + (best != null ? "Practicar otra vez" : "Empezar") + "</button></div>";
     }
     if (q.i >= n) {
@@ -2702,7 +2703,7 @@ window.MEC_MANUAL = {
         '</p><button class="btn" id="qstart">Intentar otra vez</button><div style="height:10px"></div><button class="btn ghost" id="qvocab">Repasar vocabulario</button></div>';
     }
     var item = c.practica[q.i];
-    return '<div class="bar" style="margin-bottom:16px"><i style="width:' + Math.round((q.i / n) * 100) + '%"></i></div><p class="muted" style="font-size:13px">Pregunta ' + (q.i + 1) + " de " + n + '</p><div class="q">' + esc(item.q) + "</div>" +
+    return '<div class="bar" style="margin-bottom:16px"><i style="width:' + Math.round((q.i / n) * 100) + '%"></i></div><p class="muted" style="font-size:13px">Pregunta ' + (q.i + 1) + " de " + n + (item.nivel ? '<span class="lvl lvl-' + item.nivel + '">' + ["", "Fácil", "Intermedia", "Reto"][item.nivel] + "</span>" : "") + '</p><div class="q">' + esc(item.q) + "</div>" +
       item.opciones.map(function (o, idx) {
         var cls = "opt";
         if (q.picked != null) { if (idx === item.correcta) cls += " ok"; else if (idx === q.picked) cls += " bad"; }
@@ -2746,6 +2747,9 @@ window.MEC_MANUAL = {
       '<p class="group-title">Apariencia</p><div class="seg" id="seg">' + [["auto", "Automático"], ["light", "Día"], ["dark", "Noche"]].map(function (m) {
         return '<button data-m="' + m[0] + '" class="' + (mode === m[0] ? "on" : "") + '">' + m[1] + "</button>";
       }).join("") + '</div><p class="hint">Automático: día de 7 a. m. a 7 p. m., noche el resto del tiempo.</p>' +
+      '<p class="group-title">Tema de colores</p><div class="themes" id="themes">' + THEMES.map(function (th) {
+        return '<button type="button" class="theme' + ((store.theme || "clasico") === th[0] ? " on" : "") + '" data-th="' + th[0] + '"><span class="sw-prev" style="background:' + th[2] + '"></span><b>' + esc(th[1]) + "</b></button>";
+      }).join("") + '</div><p class="hint">Cada tema tiene su versión de día y de noche.</p>' +
       '<p class="group-title">Tamaño de letra</p><div class="seg" id="fsseg">' + FS_NAMES.map(function (nm, i) {
         return '<button data-fs="' + i + '" class="' + (fsLevel() === i ? "on" : "") + '" style="font-size:' + [15, 17, 19][i] + 'px">' + nm + "</button>";
       }).join("") + "</div>" +
@@ -2759,12 +2763,15 @@ window.MEC_MANUAL = {
       '<div style="height:22px"></div><button class="btn ghost" id="save">Guardar cambios</button><div style="height:10px"></div>' +
       '<p class="hint" style="text-align:center">¿Olvidaste tu contraseña? Tu coordinadora de aula te la puede restablecer.</p>' +
       '<div style="height:10px"></div>' +
-      '<button class="btn text" id="reset">Borrar mi avance de este teléfono</button>' + '<p class="hint" style="text-align:center"><button type="button" class="linkish" data-privacy>Aviso de privacidad</button></p>' + '<div style="height:14px"></div>' + socialBlock() + nav();
+      '<p class="group-title">Ayuda</p><div class="help-btns"><button class="btn ghost iconed" type="button" data-tour>' + icon("idea") + 'Ver el tutorial de la app</button><button class="btn ghost iconed" type="button" data-install>' + icon("plussq") + 'Cómo instalar la app</button></div><div style="height:14px"></div>' + '<button class="btn text" id="reset">Borrar mi avance de este teléfono</button>' + '<p class="hint" style="text-align:center"><button type="button" class="linkish" data-privacy>Aviso de privacidad</button></p>' + '<div style="height:14px"></div>' + socialBlock() + nav();
     var color = p.color;
     bindBrandbar(); bindNav();
     document.getElementById("out").addEventListener("click", logout);
     document.getElementById("fsseg").addEventListener("click", function (e) {
       var b = e.target.closest("button"); if (!b) return; store.fs = +b.dataset.fs; save(); applyFs(); render(true);
+    });
+    document.getElementById("themes").addEventListener("click", function (e) {
+      var b = e.target.closest(".theme"); if (!b) return; store.theme = b.dataset.th; save(); applyMode(); render(true);
     });
     document.getElementById("seg").addEventListener("click", function (e) {
       var b = e.target.closest("button"); if (!b) return; store.mode = b.dataset.m; save(); render(true);
